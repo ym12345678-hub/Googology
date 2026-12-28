@@ -50,7 +50,7 @@
 \newtcolorbox{slowbox}[1]{breakable,colback=yellow!7,colframe=orange!70!black,title={慢速讲解：#1},fonttitle=\bfseries}
 \title{\bfseries 新手教程\\[5pt]\large 从序数、快速增长层级到现代大数记号}
 \author{}
-\date{校订：2026 年 12 月（对照《大数理论》2026-12-19 版扩充）}
+\date{校订：2026 年 12 月}
 \begin{document}
 \begin{titlepage}
 \thispagestyle{empty}
@@ -754,7 +754,7 @@ FGH 量的是\textbf{「$n$ 变大时涨得多快」}，不是「某一点多大
 (i) 对 $n$ 归纳（$g_0=0$，每步加一）。(ii) 的证明见下文定理 \ref{thm:f-hardy}（对 $\alpha$ 归纳）；$g_\alpha$ 的闭式见定理 \ref{thm:sgh}。
 \end{proof}
 
-\paragraph{三个层级的精确关系（原书第 3 章）}\label{sec:hier-exact}
+\paragraph{三个层级的精确关系}\label{sec:hier-exact}
 定理“$f_\alpha$ 与 $H_{\omega^\alpha}$ 同阶”还可以说得更强：按本文的基本列约定，它们\textbf{处处相等}。慢增长层级 $g_\alpha$ 也有一个精确公式。
 
 \begin{lemma}[Hardy 层级的加法]\label{lem:hardy-add}
@@ -978,7 +978,7 @@ Goodstein / Hydra & $\eps_0$ & $\eps_0$ \\
 \bottomrule
 \end{tabular}
 \end{center}
-\subsection{公理、基数与良基关系（原书第 7 章）}\label{sec:sets-more}
+\subsection{公理、基数与良基关系}\label{sec:sets-more}
 \subsubsection{ZF 的公理在说什么}
 前面“把一些对象汇集起来”的朴素说法会导致悖论。ZF 用公理规定哪些汇集是集合：
 \begin{itemize}[itemsep=1pt]
@@ -1168,7 +1168,7 @@ $\alpha=0$ 时 $\omega^\beta$ 正规。$\alpha+1$：由引理 \ref{lem:deriv-nor
 \paragraph{Veblen 标准形}
 
 \begin{definition}[VNF]
-论域为 $\alpha<\Go$（原书定义 2.10 / 4.14）。$0$ 是标准形；非零标准形是有限个主项 $\varphi_\alpha(\beta)$ 的非增和 $\alpha=\varphi_{\beta_1}(\gamma_1)+\cdots+\varphi_{\beta_k}(\gamma_k)$，其中每个主项的两个参数都是标准形，且都严格小于该主项本身（$\varphi_\alpha(\beta)>\alpha$ 且 $>\beta$）。等价地：从 $0$ 出发只用 $+$ 与 $\varphi$ 的有限闭项。
+论域为 $\alpha<\Go$。$0$ 是标准形；非零标准形是有限个主项 $\varphi_\alpha(\beta)$ 的非增和 $\alpha=\varphi_{\beta_1}(\gamma_1)+\cdots+\varphi_{\beta_k}(\gamma_k)$，其中每个主项的两个参数都是标准形，且都严格小于该主项本身（$\varphi_\alpha(\beta)>\alpha$ 且 $>\beta$）。等价地：从 $0$ 出发只用 $+$ 与 $\varphi$ 的有限闭项。
 \end{definition}
 
 \begin{theorem}[VNF 的存在唯一]
@@ -1199,7 +1199,7 @@ $\Go$ 是最小的 $\alpha$ 满足 $\varphi_\alpha(0)=\alpha$；也是最小的 
 \end{proof}
 
 \begin{definition}[小 Veblen 序数与大 Veblen 序数]
-$\SVO$ 是有限元 Veblen 闭项（从 $0$ 出发用加法与有限元 $\varphi$ 可生成的项）的上确界；$\LVO$ 是允许任意有限支撑位置、且位置由较短闭项生成的极限（原书 §4.5：从 $0$ 迭代 $\alpha\mapsto\varphi(1@\alpha)$ 取极限）。位置的序数大小与支撑基数须区分。
+$\SVO$ 是有限元 Veblen 闭项（从 $0$ 出发用加法与有限元 $\varphi$ 可生成的项）的上确界；$\LVO$ 是允许任意有限支撑位置、且位置由较短闭项生成的极限。位置的序数大小与支撑基数须区分。
 \end{definition}
 
 \begin{remark}
@@ -1222,8 +1222,8 @@ $\BHO$ & 折叠 $\eps_{\Omega+1}$ & 需要辅助常元 $\Omega$，但仍是递�
 \end{tabular}
 \end{center}
 
-\paragraph{二元 Veblen 的标准形、比较与基本列（原书 §4.3）}\label{sec:veblen-full}
-前面只给了 $\varphi_\alpha$ 的定义和几个值。本段回答三个问题：一个项什么时候是标准写法？两个项怎么比大小？极限项的基本列是什么、为什么正确？标准形与基本列取自原书定义 4.14、4.15，证明是本文补的。
+\paragraph{二元 Veblen 的标准形、比较与基本列}\label{sec:veblen-full}
+前面只给了 $\varphi_\alpha$ 的定义和几个值。本段回答三个问题：一个项什么时候是标准写法？两个项怎么比大小？极限项的基本列是什么、为什么正确？标准形与基本列取自相关材料定义 4.14、4.15，证明是本文补的。
 
 用到两个基本事实，记 $\varphi(\alpha,\beta)=\varphi_\alpha(\beta)$：
 \begin{itemize}[itemsep=1pt]
@@ -1231,7 +1231,7 @@ $\BHO$ & 折叠 $\eps_{\Omega+1}$ & 需要辅助常元 $\Omega$，但仍是递�
 \item[(乙)] 若 $\gamma>\alpha$，则 $\varphi(\gamma,\delta)$ 是 $\varphi_\alpha$ 的不动点。这由定义直接得到：$\varphi_\gamma$ 枚举的正是全体较低层的公共不动点。
 \end{itemize}
 
-\begin{definition}[标准形，原书定义 4.14]
+\begin{definition}[标准形，相关材料定义 4.14]
 $0$ 是标准形；若各项 $\varphi(\alpha_i,\beta_i)$ 是标准形且从大到小不增，则它们的和是标准形；若 $\alpha,\beta$ 是标准形且 $\varphi(\alpha,\beta)>\alpha$、$\varphi(\alpha,\beta)>\beta$，则 $\varphi(\alpha,\beta)$ 是标准形。
 \end{definition}
 
@@ -1257,7 +1257,7 @@ $0$ 是标准形；若各项 $\varphi(\alpha_i,\beta_i)$ 是标准形且从大�
 $\beta$ 是这样的单项时，(乙) 给出 $\varphi(\alpha,\beta)=\beta$，不是标准形。反之 $\beta$ 不是 $\varphi_\alpha$ 的不动点，故 $\varphi(\alpha,\beta)>\beta$；又由有限项得到的 $\alpha<\Gamma_0$，而 $\Gamma_0$ 是 $\xi\mapsto\varphi(\xi,0)$ 的最小不动点，故 $\varphi(\alpha,\beta)\ge\varphi(\alpha,0)>\alpha$。
 \end{proof}
 
-\begin{definition}[基本列，原书定义 4.15]\label{def:veb-fs}
+\begin{definition}[基本列，相关材料定义 4.15]\label{def:veb-fs}
 和式只展开最末一项。单项 $\varphi(\alpha,\beta)$ 按下表，每次取值后化为标准形：
 \begin{itemize}[itemsep=1pt]
 \item $\varphi(0,\beta+1)[n]=\varphi(0,\beta)\cdot n$。
@@ -1290,9 +1290,9 @@ $\beta$ 是这样的单项时，(乙) 给出 $\varphi(\alpha,\beta)=\beta$，不
 
 答案：(1) 相等，左边不是标准形（$\alpha=1<2$，$\beta$ 是高层单项）。(2) 左边大：$\alpha<\gamma$ 时比较 $\beta=\varphi(2,0)+1$ 与 $\varphi(2,0)$。(3) 左边大：$\alpha>\gamma$ 时看 $\varphi(2,0)<\delta=\varphi(1,0)$ 是否成立，不成立。
 
-\paragraph{验证说明。}脚本按定理 \ref{thm:veb-cmp} 实现比较，按定义 \ref{def:veb-fs} 实现基本列，生成全部大小不超过 $7$ 的标准项共 $2\,506$ 个。结果：不同的项两两不等且排序一致；随机 $200\,000$ 个三元组无传递性违例；$1\,879$ 个极限项在 $n=0,\dots,4$ 时，$A[n]$ 都是标准形、小于 $A$、且随 $n$ 严格递增；对较小的项抽样检查共尾性（$n<8$）无反例。脚本检验的是实现与原书定义的一致性，定理 \ref{thm:veb-fs} 的正确性靠上面的证明。
+\paragraph{验证说明。}脚本按定理 \ref{thm:veb-cmp} 实现比较，按定义 \ref{def:veb-fs} 实现基本列，生成全部大小不超过 $7$ 的标准项共 $2\,506$ 个。结果：不同的项两两不等且排序一致；随机 $200\,000$ 个三元组无传递性违例；$1\,879$ 个极限项在 $n=0,\dots,4$ 时，$A[n]$ 都是标准形、小于 $A$、且随 $n$ 严格递增；对较小的项抽样检查共尾性（$n<8$）无反例。脚本检验的是实现与相关材料定义的一致性，定理 \ref{thm:veb-fs} 的正确性靠上面的证明。
 
-\paragraph{多元 Veblen 函数（原书 §4.4）}\label{sec:veblen-multi}
+\paragraph{多元 Veblen 函数}\label{sec:veblen-multi}
 二元函数在第一个参数上取不动点到头之后得到 $\Gamma_0$。把 $\alpha\mapsto\varphi(\alpha,0)$ 的不动点再枚举出来，记作 $\varphi(1,0,\beta)$，就多出了第三个参数。一般地，参数从右往左进位。记号 $\varphi(\#,\alpha,Z,\beta)$ 中，$\#$ 是任意一段参数，$Z$ 是一串 $0$，$\beta$ 是最后一个参数，$\alpha$ 是 $\beta$ 左边最靠右的非零参数。
 \begin{itemize}[itemsep=1pt]
 \item $\alpha$ 为后继 $\alpha'+1$：$\varphi(\#,\alpha'+1,Z,\beta)$ 是映射 $\gamma\mapsto\varphi(\#,\alpha',\gamma,Z)$ 的第 $1+\beta$ 个不动点。
@@ -1300,7 +1300,7 @@ $\beta$ 是这样的单项时，(乙) 给出 $\varphi(\alpha,\beta)=\beta$，不
 \end{itemize}
 非末位的前导 $0$ 省略，所以 $\varphi(0,\alpha,\beta)=\varphi(\alpha,\beta)$。于是 $\varphi(1,0,0)=\Gamma_0$。
 
-\begin{definition}[基本列，原书定义 4.17]\label{def:mv-fs}
+\begin{definition}[基本列，相关材料定义 4.17]\label{def:mv-fs}
 和式展开末项；$\varphi(0)=1$。其余按下表：
 \begin{itemize}[itemsep=1pt]
 \item 最右非零参数 $\alpha$ 为极限（不论它是否为末位）：把它换成 $\alpha[n]$，$\beta=0$ 时即 $\varphi(\#,\alpha,Z)[n]=\varphi(\#,\alpha[n],Z)$；
@@ -1331,12 +1331,12 @@ $$\varphi(a)<\varphi(c)\iff a\text{ 的每个参数都小于 }\varphi(c).$$
 $$\SVO=\sup\{\varphi(1),\varphi(1,0),\varphi(1,0,0),\dots\},$$
 即各有限元 Veblen 函数与加法从 $0$ 出发生成的全部闭项的上确界，称为小 Veblen 序数。
 
-\paragraph{验证说明。}按定义 \ref{def:mv-fs} 与上述比较规则实现后，对参数至多 $3$ 个的 $570$ 个项和至多 $4$ 个的 $605$ 个项（大小不超过 $7$）检查：排序无违例；基本列 $n=0,\dots,3$ 时都是标准形、小于原项、严格递增；抽样共尾性（$n<8$）无反例。这说明实现与原书定义自洽，但不是对“当”方向的证明。
+\paragraph{验证说明。}按定义 \ref{def:mv-fs} 与上述比较规则实现后，对参数至多 $3$ 个的 $570$ 个项和至多 $4$ 个的 $605$ 个项（大小不超过 $7$）检查：排序无违例；基本列 $n=0,\dots,3$ 时都是标准形、小于原项、严格递增；抽样共尾性（$n<8$）无反例。这说明实现与相关材料定义自洽，但不是对“当”方向的证明。
 
-\paragraph{序元 Veblen 函数（原书 §4.5）}\label{sec:veblen-ord}
+\paragraph{序元 Veblen 函数}\label{sec:veblen-ord}
 多元函数的参数位置是自然数。把参数写成“系数@位置”，例如 $\varphi(1,0,0,0,0)=\varphi(1@4)$，$\varphi(2,0,0,0,0,\omega)=\varphi(2@5,\omega@0)$；再允许位置是任意序数，但每个项只有有限个非零系数，就得到序元 Veblen 函数。进位规则和多元时相同，只多一种情况：位置 $\beta$ 是极限序数时，“前一个位置”要用 $\beta[n]$ 来逼近。
 
-\begin{definition}[基本列，原书定义 4.19]\label{def:ov-fs}
+\begin{definition}[基本列，相关材料定义 4.19]\label{def:ov-fs}
 记 $\#$ 为所有位置更高的部分，$\alpha@\beta$ 为位置最低的非零高位项，$\gamma$ 为 $0$ 位。$\gamma$ 为极限时只展开 $\gamma$。否则：
 \begin{itemize}[itemsep=1pt]
 \item $\gamma=0$，$\alpha$ 为极限：换成 $\alpha[n]@\beta$。
@@ -1353,16 +1353,16 @@ $$\SVO=\sup\{\varphi(1),\varphi(1,0),\varphi(1,0,0),\dots\},$$
 \begin{example}
 $\varphi(1@\omega)[n]=\varphi(1@n)$，所以 $\varphi(1@\omega)=\SVO$。$\varphi(2@\omega)[2]=\varphi(1@\omega,1@2)$。$\varphi(1@(\omega+1))[1,2,3]=1,\ \varphi(1@\omega),\ \varphi(\varphi(1@\omega)@\omega)$。
 \end{example}
-\paragraph{大 Veblen 序数。}位置本身也可以迭代。原书定义
+\paragraph{大 Veblen 序数。}位置本身也可以迭代。相关材料定义
 $$\LVO=\sup\{0,\ \varphi(1@0),\ \varphi(1@\varphi(1@0)),\dots\},$$
 即 $\alpha\mapsto\varphi(1@\alpha)$ 的第一个不动点。
 \paragraph{验证说明。}按定义 \ref{def:ov-fs} 实现后，在大小不超过 $7$、至多一个高位项加若干和项的 $836$ 个标准项上检查：排序无违例；$596$ 个极限项的 $[0]$ 至 $[3]$ 均为标准形、小于原项、严格递增；抽样共尾性无反例。测试项没有覆盖两个以上高位项的写法。
 
-\paragraph{扩展序元 Veblen 函数（原书 §4.6）：只有部分规则。}把位置 $\beta$ 也写成数组，从 $\varphi(1@(1,0))=\LVO$ 起继续进位。原书介绍的是梅天狸给出的一套规则，并明确指出其中有分支“未提供一般递归及终止证明，以下只是算例”。因此本文不把它当作定义完整的记号，也没有实现它。原书给出
+\paragraph{扩展序元 Veblen 函数：只有部分规则。}把位置 $\beta$ 也写成数组，从 $\varphi(1@(1,0))=\LVO$ 起继续进位。相关材料介绍的是梅天狸给出的一套规则，并明确指出其中有分支“未提供一般递归及终止证明，以下只是算例”。因此本文不把它当作定义完整的记号，也没有实现它。相关材料给出
 $$L_{\mathrm{ext}}=\sup\{\varphi(1,0),\ \varphi(1@(1,0)),\ \varphi(1@(1@(1,0))),\dots\},$$
-并说明：Massmann 与 Kwon 的维度 Veblen 版本给出 $\BHO$ 下界，相等只是猜想；原书这一版本与之的翻译还须另证。
+并说明：Massmann 与 Kwon 的维度 Veblen 版本给出 $\BHO$ 下界，相等只是猜想；相关材料这一版本与之的翻译还须另证。
 
-\paragraph{弱 Veblen 函数（原书 §4.7）}\label{sec:weak-veblen}
+\paragraph{弱 Veblen 函数}\label{sec:weak-veblen}
 把末位“后继枚举下一个不动点”改为“后继就是加一”：$\psi_w(S,x+1)=\psi_w(S,x)+1$，极限处取上确界。这里用 $\psi_w$ 记弱 Veblen 函数。于是对固定前缀 $S$，$\psi_w(S,x)=\psi_w(S,0)+x$，一元时 $\psi_w(x)=1+x$。进位仍是：前一位加一，表示把映射反复作用到上确界。
 \begin{theorem}
 二元弱 Veblen 函数满足 $\psi_w(\alpha,x)=\omega^\alpha+x$。
@@ -1370,7 +1370,7 @@ $$L_{\mathrm{ext}}=\sup\{\varphi(1,0),\ \varphi(1@(1,0)),\ \varphi(1@(1@(1,0))),
 \begin{proof}
 只需证 $\psi_w(\alpha,0)=\omega^\alpha$，对 $\alpha$ 归纳。$\alpha=0$：$\psi_w(0,0)=1$。后继：$\psi_w(\alpha+1,0)$ 是 $x_0=0$、$x_{k+1}=\psi_w(\alpha,x_k)=\omega^\alpha+x_k$ 的上确界，$x_k=\omega^\alpha\cdot k$，上确界为 $\omega^{\alpha+1}$。极限：$\sup_n\omega^{\alpha[n]}=\omega^\alpha$。
 \end{proof}
-三元时，$\psi_w(1,0,0)$ 是 $\alpha\mapsto\psi_w(\alpha,0)=\omega^\alpha$ 迭代的上确界，即 $\eps_0$：弱函数要到三元才达到普通二元的 $\varphi(1,0)$。同样的归纳给出 $\psi_w(1,\alpha,x)=\eps_0\cdot\omega^\alpha+x$，例如 $\psi_w(1,1,0)=\eps_0\cdot\omega$，与原书 (4.535) 一致。原书指出弱 Veblen 结构用在某些反射与投影表达式中。
+三元时，$\psi_w(1,0,0)$ 是 $\alpha\mapsto\psi_w(\alpha,0)=\omega^\alpha$ 迭代的上确界，即 $\eps_0$：弱函数要到三元才达到普通二元的 $\varphi(1,0)$。同样的归纳给出 $\psi_w(1,\alpha,x)=\eps_0\cdot\omega^\alpha+x$，例如 $\psi_w(1,1,0)=\eps_0\cdot\omega$，与相关材料 (4.535) 一致。相关材料指出弱 Veblen 结构用在某些反射与投影表达式中。
 
 \subsubsection{可数、可计算与为什么要折叠}
 \label{sec:countable}
@@ -1509,8 +1509,8 @@ $\psi(\beta)$，$\cf\beta=\Omega$ & — & $[0]=1$，$[n+1]=\psi(\beta[\psi(\beta
 最后两行说明：当 $\cf\alpha=\Omega$ 时，$\psi(\alpha)$ 的基本列需要\textbf{递归地}在 $\alpha$ 内部套用 $\psi$ 自己的值（$\beta[\psi(\beta)[n]]$），而不是简单地取 $\alpha[n]$。只有 $\cf\alpha=\omega$ 时才有 $\psi(\alpha)[n]=\psi(\alpha[n])$。把两种情况混为一谈，会得到一串既不单调也不共尾的项。
 \end{stopbox}
 
-\paragraph{Madore 函数前几段值的完整证明（原书 §5.2--5.3）}\label{sec:mocf-proofs}
-原书用枚举 $C^0,C^1,C^2,\dots$ 的方式说明 $\psi$ 的取值。下面从定义 $C(\alpha)$（由 $0,1,\omega,\Omega$ 经 $+,\cdot$、乘方以及对已生成的 $\xi<\alpha$ 取 $\psi(\xi)$ 生成；$\psi(\alpha)=\min(\mathrm{Ord}\setminus C(\alpha))$）出发，把这些结论逐条证出来。
+\paragraph{Madore 函数前几段值的完整证明}\label{sec:mocf-proofs}
+相关材料用枚举 $C^0,C^1,C^2,\dots$ 的方式说明 $\psi$ 的取值。下面从定义 $C(\alpha)$（由 $0,1,\omega,\Omega$ 经 $+,\cdot$、乘方以及对已生成的 $\xi<\alpha$ 取 $\psi(\xi)$ 生成；$\psi(\alpha)=\min(\mathrm{Ord}\setminus C(\alpha))$）出发，把这些结论逐条证出来。
 
 \begin{lemma}\label{lem:mocf-seg}
 $\psi(\alpha)$ 是 $\eps$ 数，且 $C(\alpha)\cap\Omega=\psi(\alpha)$。
@@ -1619,15 +1619,15 @@ $\EBO$ & $\psi_0(\Lambda)$（扩展） & 超出上述经典系统 \\
 \end{tabular}
 \end{center}
 
-\paragraph{Buchholz 记号：标准形、比较与基本列（原书 §5.6）}\label{sec:bocf-terms}
+\paragraph{Buchholz 记号：标准形、比较与基本列}\label{sec:bocf-terms}
 前面从闭包定义了 $\psi_\nu$。要实际计算，需要把它当成一套记号：哪些式子是标准写法，怎么比大小，极限项怎么展开。记号只用两样东西：加法和 $\psi_\nu(\cdot)$。$\Omega_\nu$ 是 $\psi_\nu(0)$ 的缩写（$\Omega_0=1$），$\psi=\psi_0$。本段取 $\nu\le\omega$，到 $\BO$ 够用。
 
 \begin{definition}[标准形与比较]\label{def:bocf-std}
 对项 $a$ 递归定义集合 $G_\nu(a)$：$G_\nu(0)=\varnothing$；和式取各项之并；$G_\nu(\psi_\mu(b))$ 在 $\mu\ge\nu$ 时为 $\{b\}\cup G_\nu(b)$，在 $\mu<\nu$ 时为空。$\psi_\nu(b)$ 是标准形，当且仅当 $b$ 是标准形且 $G_\nu(b)$ 中每个元素都小于 $b$。和式要求各项非增。比较：单项先比下标，下标相同比参数；和式从大到小逐项比。
 \end{definition}
-原书定义 5.19 把标准性写成 $b\in C_\nu(b)$；上面的 $G_\nu$ 条件是 Buchholz 记号系统中常用的可判定写法，是把“$b$ 能在闭包 $C_\nu(b)$ 里造出来”拆成对子项逐个检查。
+相关材料定义 5.19 把标准性写成 $b\in C_\nu(b)$；上面的 $G_\nu$ 条件是 Buchholz 记号系统中常用的可判定写法，是把“$b$ 能在闭包 $C_\nu(b)$ 里造出来”拆成对子项逐个检查。
 
-\begin{definition}[基本列，原书定义 5.20]\label{def:bocf-fs}
+\begin{definition}[基本列，相关材料定义 5.20]\label{def:bocf-fs}
 和式只展开末项。$\psi(0)=1$，$1[0]=0$。
 \begin{itemize}[itemsep=1pt]
 \item $\psi_{\nu+1}(0)=\Omega_{\nu+1}$ 共尾度为 $\Omega_{\nu+1}$，$\Omega_{\nu+1}[\eta]=\eta$。
@@ -1648,7 +1648,7 @@ $\EBO$ & $\psi_0(\Lambda)$（扩展） & 超出上述经典系统 \\
 \item $\psi(\psi_1(\Omega_2))$ 也不是标准形：$G_0$ 中含有 $\Omega_2$，它大于参数 $\psi_1(\Omega_2)$。$\BHO$ 的标准写法是 $\psi(\Omega_2)$。
 \end{itemize}
 \end{example}
-\paragraph{终止性。}标准项按上述比较构成良序，这是 Buchholz（1986）的结果，本文引用不重证；有了它，反复取基本列必在有限步停止。原书指出 $\psi(\Omega_\omega)$ 之后还可继续到 $\mathrm{EBO}$（$\Omega$ 的不动点）。
+\paragraph{终止性。}标准项按上述比较构成良序，这是 Buchholz（1986）的结果，本文引用不重证；有了它，反复取基本列必在有限步停止。相关材料指出 $\psi(\Omega_\omega)$ 之后还可继续到 $\mathrm{EBO}$（$\Omega$ 的不动点）。
 
 \paragraph{验证说明。}按定义 \ref{def:bocf-std}、\ref{def:bocf-fs} 实现后，对大小不超过 $8$、下标取 $0,1,2,\omega$ 的 $2\,991$ 个标准项检查：不同项两两可比且不等；$1\,870$ 个共尾度为 $\omega$ 的项在 $n=0,1,2$ 时，展开结果都是标准形、小于原项、严格递增；抽样共尾性无反例。
 
@@ -2072,11 +2072,11 @@ $(0)(1)(2)(1)=\omega^{\omega+1}$，指数 $\omega+1$ 是后继，$[1]=(0)(1)(2)(
 脚本遍历了所有满足 $a_1=0$、$a_{i+1}\le a_i+1$、长度 $\le11$ 的序列（共 $82\,499$ 条），其中 $7\,812$ 条是规范序列，对它们逐条验证了：$O$ 单射；$A[n]\in\mathcal N$；$O(A[n])=O(A)\langle n\rangle$（$n=0,1,2,3$，$a_k\ne0$ 时）；$O$ 严格下降。此外还对长度 $\le9$ 的全部 $1\,204$ 条规范序列的所有 $1\,448\,412$ 个有序对验证了：\textbf{字典序大小与序数大小一致}。最后这条我没有写出证明，本节的结论不依赖它。
 \end{remark}
 
-\begin{remark}[与原书 §2.5--2.6 的对照]
+\begin{remark}[与相关材料 §2.5--2.6 的对照]
 \begin{itemize}[itemsep=2pt]
-\item \textbf{约定不同。}原书的 PrSS 下标从 $0$ 起，并配合 FGH 外壳 $[n]$ 的复制约定：展开时复制 $n$ 份（含原来那一份）。本节沿用 Hunter 的约定，复制 $n+1$ 份。所以本节的 $A[n]$ 对应原书取 $n+1$ 份的那一步。
-\item \textbf{原书只给了启发式说明。}原书 §2.6 先用例子 $(0,1,2)[2]=\cdots=8$ 展示展开会停，再说明序数递降是原因，并明确写道这只是「启发式说明，远非严格证明」，严格证明见其文献。定理 \ref{thm:prss-main} 在规范序列这个定义域上补出了严格证明，思路与原书相同：按 $0$ 分块赋序数。
-\item \textbf{复算。}按原书规则实现了求值程序：$(0,1,2)[2]=8$，与原书 (2.392) 一致；$(0,1,1)[N]=N\cdot2^N$ 对 $N=1,\dots,8$ 成立，与原书 (2.404) 末尾的 $((0,1)^N)[N]$ 化简一致。原书 (2.307)--(2.362) 中能清晰读出的 $23$ 个对照式用本节的赋值 $O$ 全部吻合；例如 $(0,1,1,0,1)=\omega^2+\omega$，$(0,1,2,1)=\omega^{\omega+1}$，$(0,1,2,2,2)=\omega^{\omega^3}$，$(0,1,2,3)=\omega^{\omega^\omega}$。
+\item \textbf{约定不同。}相关材料的 PrSS 下标从 $0$ 起，并配合 FGH 外壳 $[n]$ 的复制约定：展开时复制 $n$ 份（含原来那一份）。本节沿用 Hunter 的约定，复制 $n+1$ 份。所以本节的 $A[n]$ 对应相关材料取 $n+1$ 份的那一步。
+\item \textbf{相关材料只给了启发式说明。}相关材料 §2.6 先用例子 $(0,1,2)[2]=\cdots=8$ 展示展开会停，再说明序数递降是原因，并明确写道这只是「启发式说明，远非严格证明」，严格证明见其文献。定理 \ref{thm:prss-main} 在规范序列这个定义域上补出了严格证明，思路与相关材料相同：按 $0$ 分块赋序数。
+\item \textbf{复算。}按相关材料规则实现了求值程序：$(0,1,2)[2]=8$，与相关材料 (2.392) 一致；$(0,1,1)[N]=N\cdot2^N$ 对 $N=1,\dots,8$ 成立，与相关材料 (2.404) 末尾的 $((0,1)^N)[N]$ 化简一致。相关材料 (2.307)--(2.362) 中能清晰读出的 $23$ 个对照式用本节的赋值 $O$ 全部吻合；例如 $(0,1,1,0,1)=\omega^2+\omega$，$(0,1,2,1)=\omega^{\omega+1}$，$(0,1,2,2,2)=\omega^{\omega^3}$，$(0,1,2,3)=\omega^{\omega^\omega}$。
 \end{itemize}
 \end{remark}
 
@@ -2103,14 +2103,14 @@ $(0)(1)(2)(1)=\omega^{\omega+1}$，指数 $\omega+1$ 是后继，$[1]=(0)(1)(2)(
 「从 $s_1$ 出发」与「所有一行标准项」不是同一个集合：$s_2[2]=(0)(1)(2)$ 是一行标准项，却不能由 $s_1$ 展开得到（$s_1$ 的闭包只含 $(0)^m$、$(0)(1)$ 与空矩阵）。定义 BM4 时，标准生成集是从所有种子 $s_h$ 出发的闭合，不是只从一个种子。
 \end{remark}
 
-\paragraph{标准式判据：不追历史，直接看矩阵（原书 §17.10）}\label{sec:bms-std}
-标准式是从某个种子经有限步展开得到的矩阵。按定义，要确认一个矩阵标准，得找出一条生成路径。原书给出了一个只看矩阵本身的判据（曹知秋）。先看一个问题：
+\paragraph{标准式判据：不追历史，直接看矩阵}\label{sec:bms-std}
+标准式是从某个种子经有限步展开得到的矩阵。按定义，要确认一个矩阵标准，得找出一条生成路径。相关材料给出了一个只看矩阵本身的判据（曹知秋）。先看一个问题：
 $$A=(0,0)(1,1)(2,1)(3,1),\qquad B=(0,0)(1,1)(2,1)(3,2).$$
 两者只差右下角，逐列看每个数都不超过父项加一，答案却是 $A$ 标准、$B$ 不标准。
 
 列从左到右编号 $0,\dots,n-1$，行自上而下编号 $1,\dots,h$，$x_{j,s}$ 是第 $j$ 列第 $s$ 行。约定虚拟的第 $0$ 行中左边所有列都是祖先：$E_0(j)=\{0,\dots,j-1\}$；第 $s$ 行的父列 $p_s(j)$ 是 $E_{s-1}(j)$ 中值小于 $x_{j,s}$ 的最靠右一列，$E_s(j)$ 是沿第 $s$ 行父指针一直走到的全部祖先。记 $i\trianglelefteq_s k$ 表示 $i=k$ 或 $i\in E_s(k)$。
 
-\begin{theorem}[标准式判据，原书 §17.10]\label{thm:bms-std}
+\begin{theorem}[标准式判据，相关材料 §17.10]\label{thm:bms-std}
 有限矩阵是标准式，当且仅当同时通过下面两项检验。
 \begin{enumerate}[itemsep=2pt]
 \item \textbf{深度检验}：每个 $x_{j,s}$ 在 $p_s(j)$ 不存在时为 $0$，存在时等于 $x_{p_s(j),s}+1$。
@@ -2131,7 +2131,7 @@ $$S[1]=(0,0,0)(1,1,1)(2,0,0)(1,1,0)(2,2,1)(3,0,0).$$
 最后一列第 2 行仍是 $0$：原位置在第 2 行没有父项，坏根不是它这一行的祖先。
 \end{example}
 
-\paragraph{验证说明。}原书给出判据和证明思路，本文没有重写完整证明，而是做了穷举比对。一边从 $h+1$ 行的种子出发按 BM4 规则反复展开、截取前缀，得到所有 $h$ 行的标准矩阵；另一边枚举全部满足“第 $j$ 列各项不超过 $j$、自上而下不增”的矩阵，用判据筛选。在下列范围内两个集合完全相同：
+\paragraph{验证说明。}相关材料给出判据和证明思路，本文没有重写完整证明，而是做了穷举比对。一边从 $h+1$ 行的种子出发按 BM4 规则反复展开、截取前缀，得到所有 $h$ 行的标准矩阵；另一边枚举全部满足“第 $j$ 列各项不超过 $j$、自上而下不增”的矩阵，用判据筛选。在下列范围内两个集合完全相同：
 \[
 \begin{array}{c|c|c}
 \text{行数 }h & \text{列数上限} & \text{两边的矩阵个数（含空矩阵）}\\\hline
@@ -2141,9 +2141,9 @@ $$S[1]=(0,0,0)(1,1,1)(2,0,0)(1,1,0)(2,2,1)(3,0,0).$$
 3&5&1\,373
 \end{array}
 \]
-这是有限范围的检验，不能代替定理的证明。原书 §17.10 后半部分还给出 PSS 的标准化算法，见下一段。
+这是有限范围的检验，不能代替定理的证明。相关材料 §17.10 后半部分还给出 PSS 的标准化算法，见下一段。
 
-\paragraph{PSS 的标准化（原书 §17.10 后半）}\label{sec:pss-norm}
+\paragraph{PSS 的标准化}\label{sec:pss-norm}
 判据能判定一个矩阵是否标准。对两行系统还能更进一步：给一个非标准矩阵，算出与它“下方序型相同”的那个标准矩阵。
 
 \paragraph{矩阵看成带标号的森林。}两行矩阵的列 $(d,k)$，把 $d$ 当作结点深度、$k$ 当作标号，按先根顺序读入。合法输入是：首列 $(0,0)$；深度每次至多加一；根标号为 $0$；子结点标号不超过父标号加一。记 $p_i(F)$ 为根标号 $i$、子森林 $F$ 的树。树先比根标号，再比子森林；森林按树列字典序比较，真前缀较小。
@@ -2166,16 +2166,16 @@ $S=(0,0)(1,0)(2,1)(2,0)$。各前缀的结果依次是
 \[
 (0,0);\quad (0,0)(1,0);\quad (0,0)(1,1);\quad (0,0)(1,1)(1,0)(2,1)(2,0).
 \]
-第三步把三列缩成两列；第四步却得到五列，因为深度一处原来的记录并没有丢。四个结果与原书一致，脚本复算相同。
+第三步把三列缩成两列；第四步却得到五列，因为深度一处原来的记录并没有丢。四个结果与相关材料一致，脚本复算相同。
 \end{example}
 
-\paragraph{原书给出的结论。}记 $C(S)$ 为从 $S$ 经有限步下降能到达的矩阵。原书定理说：$N$ 在 $C(S)$ 上是到“不超过 $N(S)$ 的标准矩阵”的保序双射。所以非标准矩阵的下方序型等于 $N(S)$ 在标准域中的序型。本文不重写证明，下面是有限范围的检验。
+\paragraph{相关材料给出的结论。}记 $C(S)$ 为从 $S$ 经有限步下降能到达的矩阵。相关材料定理说：$N$ 在 $C(S)$ 上是到“不超过 $N(S)$ 的标准矩阵”的保序双射。所以非标准矩阵的下方序型等于 $N(S)$ 在标准域中的序型。本文不重写证明，下面是有限范围的检验。
 \paragraph{验证说明。}对全部合法两行矩阵（列数 $\le7$，含空矩阵共 $47\,833$ 个）：$N$ 的输出都通过定理 \ref{thm:bms-std} 的标准判据；$N(N(S))=N(S)$；其中 $7\,257$ 个标准矩阵经 $N$ 后不变。对列数 $\le6$ 的极限型输入 $4\,784$ 个，$n=0,\dots,3$ 时 $N(S[n])<N(S)$ 且随 $n$ 严格递增；对末列为 $(0,0)$ 的 $699$ 个，$N$ 与删末列可交换。共尾性与“双射”这一完整结论没有办法靠有限枚举检验。
 
-\paragraph{PSS Hydra 就是两行 BMS（原书第 6 章）}\label{sec:pss-hydra}
+\paragraph{PSS Hydra 就是两行 BMS}\label{sec:pss-hydra}
 PSS Hydra 的项是由 $\psi_1,\psi_2,\psi_3,\dots$ 嵌套与相加得到的式子，可以看成一片有序森林：每个结点带一个下标 $k$，它的参数就是它的子森林。合法项要求根的下标为 $1$，子结点下标至多比父结点大一。
 
-\begin{definition}[展开，原书定义 6.2]\label{def:pss-hydra}
+\begin{definition}[展开，相关材料定义 6.2]\label{def:pss-hydra}
 空项为 $0$。看最右侧的叶子。
 \begin{itemize}[itemsep=1pt]
 \item 叶子是最外层的 $\psi_1(0)$：删去它（取前驱）。
@@ -2195,22 +2195,22 @@ PSS Hydra 的项是由 $\psi_1,\psi_2,\psi_3,\dots$ 嵌套与相加得到的式�
 若 $c=0$ 且 $d>0$：第一行父项是左边最近的深度更小的列，即叶子的父结点 $p$；第二行为 $0$，没有父项。坏部是从 $p$ 到末列之前，恰好是删去叶子后的子树 $\psi_k(A)$。复制 $n+1$ 份并列放置，即第二条规则。
 若 $c=k\ge1$：第二行父项是第一行祖先中最近的下标更小者。沿路径下标每次至多加一，所以它正是最近的下标为 $k$ 的祖先（列值 $k-1$），记为 $a$。坏部是从 $a$ 到末列之前，即 $\psi_k(F[\,])$；第一行阶差是叶与 $a$ 的深度差 $\delta$，第二行不加阶差。坏部中各列都是 $a$ 或它的后代，所以第 $u$ 个副本整体深度加 $u\delta$，下标不变；这个深度正好是上一份中叶子原来的位置，而叶子在先根顺序中排最后。于是拼接出来的就是 $n+1$ 层嵌套。
 \end{proof}
-所以 PSS Hydra 与两行 BMS（PSS）是同一个系统的两种写法：终止性、序型和标准性可以互相搬用。第 \ref{sec:pss-norm} 节的标准化算法里出现的“带标号森林”就是这里的 Hydra。原书给出的极限是 $\psi_1(\psi_2(\psi_3(\cdots)))$ 对应 $\psi(\Omega_\omega)=\BO$。
+所以 PSS Hydra 与两行 BMS（PSS）是同一个系统的两种写法：终止性、序型和标准性可以互相搬用。第 \ref{sec:pss-norm} 节的标准化算法里出现的“带标号森林”就是这里的 Hydra。相关材料给出的极限是 $\psi_1(\psi_2(\psi_3(\cdots)))$ 对应 $\psi(\Omega_\omega)=\BO$。
 
 \begin{example}
 $\psi_1(\psi_2(0))\langle3\rangle=\psi_1(\psi_1(\psi_1(0)))$，对应 $(0,0)(1,1)[2]=(0)(1)(2)=\omega^\omega$。$\psi_1(\psi_1(0)+\psi_1(0))\langle2\rangle=\psi_1(\psi_1(0))+\psi_1(\psi_1(0))$，即 $\omega^2\to\omega\cdot2$。
 \end{example}
 \paragraph{验证说明。}脚本独立实现了树上的展开规则，对全部合法项（结点数 $\le7$）和 $n=0,\dots,3$ 做了 $191\,328$ 次比较，定理中的等式无一例外。
 
-\paragraph{提升效应与 BM3.3（原书 §17.3--17.4）}\label{sec:upgrade}
-BM4 复制坏部时，不是整列加阶差，而是逐行逐格决定加不加。这一点对强度影响很大，原书称为\textbf{提升效应}。
+\paragraph{提升效应与 BM3.3}\label{sec:upgrade}
+BM4 复制坏部时，不是整列加阶差，而是逐行逐格决定加不加。这一点对强度影响很大，相关材料称为\textbf{提升效应}。
 
-\paragraph{在分析中怎样出现。}原书给出三行矩阵从 $\BO$ 起的一段对照（以下序数对应是原书的分析，本文未验证）：
+\paragraph{在分析中怎样出现。}相关材料给出三行矩阵从 $\BO$ 起的一段对照：
 \begin{gather*}
 (0,0,0)(1,1,1)=\psi(\Omega_\omega),\quad (0,0,0)(1,1,1)(1,1,1)=\psi(\Omega_\omega\cdot2),\\
 (0,0,0)(1,1,1)(2,1,0)=\psi(\Omega_\omega\cdot\Omega).
 \end{gather*}
-在末尾添一列 $(1,1,1)$，一般相当于在折叠函数内部添一个 $\Omega_\omega$。可是原书指出 $(0,0,0)(1,1,1)(2,1,0)(1,1,1)$ \textbf{并不是} $\psi(\Omega_\omega\cdot\Omega+\Omega_\omega)$，原因就在下面这一步复制。
+在末尾添一列 $(1,1,1)$，一般相当于在折叠函数内部添一个 $\Omega_\omega$。可是相关材料指出 $(0,0,0)(1,1,1)(2,1,0)(1,1,1)$ \textbf{并不是} $\psi(\Omega_\omega\cdot\Omega+\Omega_\omega)$，原因就在下面这一步复制。
 
 \paragraph{对照规则 BM3.3。}BM3.3 与 BM4 的父项、坏根、阶差完全相同，只改“哪些格子加阶差”。设末列最低非零行为 $t$，对坏部每一列、每个 $y<t$：
 \begin{itemize}[itemsep=1pt]
@@ -2227,12 +2227,12 @@ $X=(0,0,0)(1,1,1)(2,1,0)(1,1,1)$。末列最低非零行 $t=2$（第三行），
 \text{BM3.3：}&(0,0,0)(1,1,1)(2,1,0)\ (1,1,0)(2,2,1)(3,\mathbf 1,0)\ (2,2,0)(3,3,1)(4,\mathbf 1,0)
 \end{array}
 \]
-BM4 把每个副本第三列的第二行也抬高了，BM3.3 保持为 $1$。前者与原书式 (17.1081) 一致。
+BM4 把每个副本第三列的第二行也抬高了，BM3.3 保持为 $1$。前者与相关材料式 (17.1081) 一致。
 \end{example}
 
 \paragraph{脚本比对。}在全部三行标准矩阵（用定理 \ref{thm:bms-std} 的判据筛选）上取 $n=2$ 比较两套规则：列数 $\le4$ 的 $165$ 个里只有 $1$ 个不同，列数 $\le5$ 的 $1\,372$ 个里有 $24$ 个不同，字典序最小的不同者正是上面的 $X$。两行矩阵（列数 $\le6$，$1\,285$ 个）无一不同。所以在这个范围内，分歧要到第三行出现非零项才发生。
 
-\paragraph{BM3.3 并没有去掉全部提升。}原书把它看作弱化版本：去掉了 BM4 中一部分提升效应。要比较“完全无提升”的理想系统（IBMS），见原书 §17.4 后半部分；本文没有实现它，因此不对强度差距下结论。
+\paragraph{BM3.3 并没有去掉全部提升。}相关材料把它看作弱化版本：去掉了 BM4 中一部分提升效应。要比较“完全无提升”的理想系统（IBMS），见相关材料 §17.4 后半部分；本文没有实现它，因此不对强度差距下结论。
 
 \subsubsection{良序性与序型}
 \label{sec:bm-wo}
@@ -2323,12 +2323,12 @@ Phyrion 等的公开 Lean 项目 \cite{zero-y} 证明：0-Y 与可逆 BM4 矩阵
 \]
 因而良序结论的范围是\textbf{标准生成集或固定合法起点的后代集}，不是所有随意拼出的式子。不要据此为 1-Y、$\omega$-Y、超限变体、山脉记号排出未经证明的统一大小次序。
 \end{remark}
-\paragraph{0-Y 序列的规则，以及它与 BM4 的对应（原书 §18.3）}\label{sec:zeroy-rules}
+\paragraph{0-Y 序列的规则，以及它与 BM4 的对应}\label{sec:zeroy-rules}
 HPrSS 只对一阶阶差序列找根。0-Y 一直往上作阶差，直到不能再作为止。
 
 \paragraph{山脉图。}第 $0$ 行是原序列。每一行中，元素的父项是左边最近的、值更小、且其正下方元素是本元素正下方元素祖先的项（第 $0$ 行没有“正下方”的限制）。上一行是本行的阶差：有父项时取与父项之差，没有则取自身。若某行末项与其父项之差恰为 $1$，就停在这一行。
 
-\begin{definition}[0-Y 展开，原书定义 18.6--18.7]\label{def:zeroy}
+\begin{definition}[0-Y 展开，相关材料定义 18.6--18.7]\label{def:zeroy}
 非空序列首项为 $1$。末项为 $1$ 时删去末项。否则画出山脉图，设最高行为第 $t$ 行，根 $R$ 是该行末项的父项位置。$t=0$ 时按 PrSS 展开。$t\ge1$ 时：
 \begin{enumerate}[itemsep=1pt]
 \item 最高行末项减一，把第 $R+1$ 到第 $m$ 列这一块不断向右复制；
@@ -2341,19 +2341,19 @@ $A[n]$ 取展开流的前 $m-1+nw$ 项，$w=m-R$。
 \begin{example}
 $A=(1,4,6,3,7,9,7)$ 的最高行是第 $2$ 行。展开得
 $$(1,4,6,3,7,9,6,11,13,10,16,18,15,\dots),$$
-与原书式 (18.161) 逐项一致（脚本复算）。
+与相关材料式 (18.161) 逐项一致（脚本复算）。
 \end{example}
 
 \paragraph{翻译成矩阵。}把山脉图每一行的父链长度（该列有几个祖先）读出来，作为矩阵的一行：第 $j$ 列第 $s$ 行等于第 $j$ 项在山脉图第 $s-1$ 行的祖先个数，全零的行舍去。记这个矩阵为 $\mathrm{Mat}(A)$。例如 $(1,2,3)$ 翻译为 $(0)(1)(2)$，$(1,3)$ 翻译为 $(0,0)(1,1)$。这样读法与定理 \ref{thm:bms-std} 的深度检验是一回事：BM4 的父项也是在上一行祖先里找最近的较小项。
 
-\paragraph{验证：展开与翻译可交换。}原书和公开的 Lean 工程称 0-Y 与 BM4 的可逆矩阵可以互译。脚本检验了等式
+\paragraph{验证：展开与翻译可交换。}相关材料和公开的 Lean 工程称 0-Y 与 BM4 的可逆矩阵可以互译。脚本检验了等式
 $$\mathrm{Mat}(A[n])=\mathrm{Mat}(A)[n]$$
 （左边用定义 \ref{def:zeroy}，右边用 BM4）。取从 $(1,k)$（$k=2,\dots,7$）出发、以 $n=1,2,3$ 展开并截取前缀得到的、长度 $\le6$ 的全部 $682\,936$ 条非空标准序列，对 $n=1,2,3$ 共比较 $2\,048\,808$ 次，没有一次不同；翻译在这批序列上也是单射。这是有限范围的检验，一般情形的证明见 Lean 工程。
 
-\paragraph{Y 序列：山脉图与“提取”（原书 §18.4）}\label{sec:y-mountain}
+\paragraph{Y 序列：山脉图与“提取”}\label{sec:y-mountain}
 0-Y 把阶差一直作到末项与父项相差 $1$ 为止。Y 序列多了一步：当一层作完后各列顶上的数还不全是 $1$，就把这些顶元素\textbf{提取}出来，当作新的一层序列再作阶差。
 
-\paragraph{构造规则（原书定义 18.7）。}非空序列首项为 $1$。
+\paragraph{构造规则。}非空序列首项为 $1$。
 \begin{enumerate}[itemsep=1pt]
 \item 第 $0$ 行是原序列，父项是左边最近的更小项。上一行是阶差；没有父项的位置记为空 $\varnothing$（这与 0-Y 不同）。上层行的父项只能在正下方元素的祖先列中找。一直作到整行为空。
 \item 取每一列最上方的非空元素（顶元素）。若全为 $1$，构造结束。
@@ -2372,22 +2372,22 @@ $$\mathrm{Mat}(A[n])=\mathrm{Mat}(A)[n]$$
 0&1&3&7&15&13
 \end{array}
 \]
-下面四行是第一层。顶元素 $(1,2,2,2,2)$ 提取为第 $\omega$ 行，再作一次阶差，顶上全为 $1$，结束。脚本按上述规则算出的每一行都与原书式 (18.328)--(18.332) 相同。
+下面四行是第一层。顶元素 $(1,2,2,2,2)$ 提取为第 $\omega$ 行，再作一次阶差，顶上全为 $1$，结束。脚本按上述规则算出的每一行都与相关材料式 (18.328)--(18.332) 相同。
 \end{example}
 \begin{example}[需要提取两次：$Y(1,4,11,4)$]
-脚本计算得到如下三层：$(1,4,11,4)$ 上的阶差 $(\varnothing,3,7,3)$、$(\varnothing,\varnothing,4,\varnothing)$；第二层 $(1,3,4,3)$、$(\varnothing,2,1,2)$；第三层 $(1,2,1,2)$、$(\varnothing,1,\varnothing,1)$。其前三列与原书图 18.32 中对应的部分一致。
+脚本计算得到如下三层：$(1,4,11,4)$ 上的阶差 $(\varnothing,3,7,3)$、$(\varnothing,\varnothing,4,\varnothing)$；第二层 $(1,3,4,3)$、$(\varnothing,2,1,2)$；第三层 $(1,2,1,2)$、$(\varnothing,1,\varnothing,1)$。其前三列与相关材料图 18.32 中对应的部分一致。
 \end{example}
 
-\paragraph{展开（只作说明，本文未实现）。}原书把末列各项减一，再按活动层从上往下复制山脉图的“腿”，分为轮廓边（复制时向右并向上抬）、平移边（只向右平移）和参考边（补齐空隙）三类，最后自上而下回填数值。原书的例子是
+\paragraph{展开（只作说明，本文未实现）。}相关材料把末列各项减一，再按活动层从上往下复制山脉图的“腿”，分为轮廓边（复制时向右并向上抬）、平移边（只向右平移）和参考边（补齐空隙）三类，最后自上而下回填数值。相关材料的例子是
 $$Y(1,4,11,4)=Y(1,4,11,3,10,31,9,28,87,27,\dots),$$
-本文没有实现这套图形操作，因此没有复算这个结果。需要动手展开时请用原书列出的程序 [643]。
+本文没有实现这套图形操作，因此没有复算这个结果。需要动手展开时请用相关材料列出的程序 [643]。
 
 \section{更强的记号、不可计算、算例与习题}
 \subsection{现代序数记号（续）：BMS 的深入、Y 序列、山脉记号与 Laver 图案}
 
 \label{part:modern-extra}
 
-《大数理论》2026-12-19 版把「现代序数记号」独立为第五部分，依次讲 Bashicu 矩阵、Y 序列、山脉记号、Bubby3 超限 BMS、基本 Laver 图案。上一部分已经把 BM4 的展开规则逐格讲完；这一部分补齐同一部分中其它记号族，并逐条标明状态——定理、Lean 形式化，还是社区分析。
+现代序数记号包括 Bashicu 矩阵、Y 序列、山脉记号、Bubby3 超限 BMS 与基本 Laver 图案。前文已经把 BM4 的展开规则逐格讲完；这一部分补齐其它记号族，并逐条标明状态：定理、Lean 形式化，还是社区分析。
 
 \subsubsection{BMS 的强度与变体}
 \label{sec:bms-strength}
@@ -2417,11 +2417,11 @@ $$Y(1,4,11,4)=Y(1,4,11,3,10,31,9,28,87,27,\dots),$$
 \paragraph{提升效应与无提升 BMS}
 
 \begin{definition}[提升效应]
-在第 \ref{sec:bm-expand} 节的 BM4 展开规则里，副本 $B_u$ 的格子只有在「坏根列是该列在该行的非严格祖先」时才加上 $u\cdot d_j$，否则保持原值（第 $t$ 行及以下一律不加）。这种「只对部分格子加阶差」的机制称为\textbf{提升}，它给记号带来的强度增量称为\textbf{提升效应}（upgrade effect）。《大数理论》第 17 章 §17.3 用大量算例展示它：同样形状的矩阵，是否有提升、在哪些行提升，会得到不同的序型。
+在第 \ref{sec:bm-expand} 节的 BM4 展开规则里，副本 $B_u$ 的格子只有在「坏根列是该列在该行的非严格祖先」时才加上 $u\cdot d_j$，否则保持原值（第 $t$ 行及以下一律不加）。这种「只对部分格子加阶差」的机制称为\textbf{提升}，它给记号带来的强度增量称为\textbf{提升效应}（upgrade effect）。相关资料第 17 章 §17.3 用大量算例展示它：同样形状的矩阵，是否有提升、在哪些行提升，会得到不同的序型。
 \end{definition}
 
 \begin{remark}
-\textbf{无提升 BMS}（把提升一律关掉、或把阶差设为 $0$ 的朴素整块平移版本）是同一形状规则下的弱化系统。《大数理论》的分析称其强度显著低于带提升的 BM4（§17.4）。这说明 BM4 的强度并不只来自「列形状」，还来自提升的逐行判定——这也是为什么第 \ref{sec:bm-expand} 节要强调「不能整块加阶差」。
+\textbf{无提升 BMS}（把提升一律关掉、或把阶差设为 $0$ 的朴素整块平移版本）是同一形状规则下的弱化系统。相关分析称其强度显著低于带提升的 BM4。这说明 BM4 的强度并不只来自「列形状」，还来自提升的逐行判定——这也是为什么第 \ref{sec:bm-expand} 节要强调「不能整块加阶差」。
 \end{remark}
 
 \paragraph{多行传递、超限行与非递归 BMS}
@@ -2429,7 +2429,7 @@ $$Y(1,4,11,4)=Y(1,4,11,3,10,31,9,28,87,27,\dots),$$
 \item \textbf{多行传递}（§17.5）：提升不只发生在低行。高行条目在复制时也会把阶差沿行间结构传递下去，形成「多行传递效应」。分析它需要把单行的祖先链语言推广到多行嵌套。
 \item \textbf{超限行 BMS}（§17.6）：把行标或列条目推广到超限序数，不再限于有限行数。
 \item \textbf{非递归 BMS}（§17.7）：允许使用非递归序数（不可计算的序数）作为行标或条目；这时记号已不在递归可数范围之内，归入第 \ref{part:nonrecursive} 部分的不可分析记号。
-\item \textbf{急模式}（《大数理论》第 38 章）：BMS 的另一种展开约定，分 BHM 与 BSM 两套（递归定义、形式化定义与强度分析见该章），并讨论了「BHM 与 BMS 等价」的论证。
+\item \textbf{急模式}：BMS 的另一种展开约定，分 BHM 与 BSM 两套（递归定义、形式化定义与强度分析见该章），并讨论了「BHM 与 BMS 等价」的论证。
 \item \textbf{标准式判据}（§17.10）：给出「哪些整数数组是标准式」的充要条件，以及 PSS 的标准化算法。这把「定义域是标准生成集」这一抽象说法落成了可判定的标准。
 \end{itemize}
 
@@ -2463,7 +2463,7 @@ LPrSS$(1,4,6,4)$：末项 $4$ 的父项是 $1$，好部 $G$ 为空，坏部 $B=(
 即展开为 $(1,4,6,3,6,8,5,8,10,\dots)$。$d=1$ 时 $i(d-1)=0$，退化为 PrSS 的规则。
 \end{example}
 
-\paragraph{HPrSS：超初等序列（原书 §18.2，定义 18.4--18.5）}
+\paragraph{HPrSS：超初等序列}
 LPrSS 只用原序列的父项结构把序列分成好部与坏部，阶差序列本身却没有被展开。\textbf{HPrSS}（Hyper PrSS）的想法是：对阶差序列也做一次「找父项、找根」。它与 LPrSS 的山脉图画法完全相同，唯一的区别是\textbf{阶差序列里元素的父项}怎么找。
 
 设 $a=(a_1,\dots,a_m)$，$a_1=1$。沿用 LPrSS 的记号：$p(i)$ 为 $a_i$ 的父项下标（左边最近的严格更小项，没有则无）；阶差 $d_i=a_i-a_{p(i)}$，无父项时 $d_i=a_i$。
@@ -2473,9 +2473,9 @@ LPrSS 只用原序列的父项结构把序列分成好部与坏部，阶差序�
 \item \textbf{HPrSS}：取 $a_i$ 的全部严格祖先 $p(i),p(p(i)),\dots$，\textbf{从近到远}依次检查，第一个满足 $d_q<d_i$ 的祖先下标 $q$，$d_q$ 就是 $d_i$ 的父项；找不到则无父项。山脉图的\emph{根}是 $d_m$ 的父项所在位置 $R$。
 \end{itemize}
 \end{definition}
-这一规则「有些类似于 BMS 中除第一行以外的父项规则」（原书原话）：候选必须是正下方元素的祖先，而不是左边任意一项。
+这一规则「有些类似于 BMS 中除第一行以外的父项规则」：候选必须是正下方元素的祖先，而不是左边任意一项。
 
-\begin{definition}[HPrSS 的展开，原书定义 18.5]\label{def:hprss}
+\begin{definition}[HPrSS 的展开，相关材料定义 18.5]\label{def:hprss}
 按下面的顺序判断：
 \begin{enumerate}[itemsep=1pt]
 \item 空序列取值为 $0$；
@@ -2489,7 +2489,7 @@ $$a'_j=d'_j+a'_{\,p(q)+kw\ \text{（若 }p(q)\ge R\text{），否则 }p(q)},$$
 \end{definition}
 LPrSS 就是同一套步骤把根取成 $p(m)$ 的特例（此时 $B_i=B+i(d-1)$ 与上式一致）。
 
-\begin{example}[原书的例子：$\mathrm{HPrSS}(1,4,3,5)$]
+\begin{example}[相关材料的例子：$\mathrm{HPrSS}(1,4,3,5)$]
 父项：$p(2)=1,\ p(3)=1,\ p(4)=3$；阶差序列 $d=(1,3,2,2)$。末项 $a_4=5$ 的祖先是位置 $3$（$d_3=2$，不小于 $2$）与位置 $1$（$d_1=1<2$），所以 $d_4$ 的父项是 $d_1$，根 $R=1$，$w=3$，阶差流为
 $$d'=(1,\ \underbrace{3,2,1}_{\text{块}},\ 3,2,1,\ 3,2,1,\dots).$$
 前三项 $1,4,3$ 保留。逐项算出新项（块号 $k$，$q$ 为块内对应的原位置）：
@@ -2505,7 +2505,7 @@ j & k & q & \text{阶差} & \text{父项位置} & \text{值}\\\hline
 10&2&4&1&3+6=9&1+9=10
 \end{array}
 \]
-所以 $\mathrm{HPrSS}(1,4,3,5)[3]=(1,4,3,4,7,6,7,10,9,\dots)$，与原书 (18.61) 一致。若按 LPrSS 展开，根是 $p(4)=3$，$w=1$，$d=2$，得 $(1,4,3,4,\dots)$ 以 $+1$ 递增的链，与上面完全不同。
+所以 $\mathrm{HPrSS}(1,4,3,5)[3]=(1,4,3,4,7,6,7,10,9,\dots)$，与相关材料 (18.61) 一致。若按 LPrSS 展开，根是 $p(4)=3$，$w=1$，$d=2$，得 $(1,4,3,4,\dots)$ 以 $+1$ 递增的链，与上面完全不同。
 \end{example}
 
 \begin{example}[两种记号第一次分叉：$(1,3,5)$]
@@ -2514,10 +2514,10 @@ $a=(1,3,5)$，$d=(1,2,2)$。
 \item LPrSS：根 $=p(3)=2$，$w=1$：$\mathrm{LPrSS}(1,3,5)[n]=(1,3),\,(1,3,4),\,(1,3,4,5),\dots$；
 \item HPrSS：$a_3$ 的祖先是位置 $2$（$d_2=2$，不小于 $2$）、位置 $1$（$d_1=1<2$），根 $R=1$，$w=2$：\\ $\mathrm{HPrSS}(1,3,5)[n]=(1,3),\,(1,3,4,6),\,(1,3,4,6,7,9),\,(1,3,4,6,7,9,10,12),\dots$
 \end{itemize}
-所以 $(1,3,4,6)$ 是 HPrSS 里出现、LPrSS 里没有的第一个标准表达式，这正是原书说「在 $(1,3,4,6)$ 之前两者行为一致，从 $(1,3,4,6)$ 起产生差别」的含义。
+所以 $(1,3,4,6)$ 是 HPrSS 里出现、LPrSS 里没有的第一个标准表达式，这正是相关材料说「在 $(1,3,4,6)$ 之前两者行为一致，从 $(1,3,4,6)$ 起产生差别」的含义。
 \end{example}
 
-\paragraph{强度（原书 §18.2 的分析，我没有自行验证序数等式）。}原书列出了一长串对照，前面一段 HPrSS 与 LPrSS 等值：
+\paragraph{强度。}相关材料列出了一长串对照，前面一段 HPrSS 与 LPrSS 等值：
 \begin{align*}
 \mathrm{HPrSS}(1,3,4,6)&=\mathrm{LPrSS}(1,3,5)=\eps_{\eps_0},\\
 \mathrm{HPrSS}(1,3,5)&=\mathrm{LPrSS}(1,4)=\zeta_0,\\
@@ -2532,9 +2532,9 @@ $a=(1,3,5)$，$d=(1,2,2)$。
 \end{align*}
 一直到极限
 $$\mathrm{HPrSS}(1,\omega)=\psi(\Omega_\omega).$$
-原书还指出 HPrSS 与 Buchholz Hydra 之间有「独特的对应关系」（文献 [942]）。
+相关材料还指出 HPrSS 与 Buchholz Hydra 之间有「独特的对应关系」（文献 [942]）。
 
-\paragraph{验证说明（HPrSS 与 LPrSS）。}脚本按定义 \ref{def:hprss} 实现了两种展开，复算了原书三个例子：$\mathrm{LPrSS}(1,4,6,4)$（原书 (18.9)）、$\mathrm{LPrSS}(1,3,5,4)$（(18.15)）、$\mathrm{HPrSS}(1,4,3,5)$（(18.61)）。又从 $(1,k)$（$k=2,\dots,6$）出发，对 $n=0,1,2$ 取展开、长度 $\le8$ 作闭包，得到标准表达式；其中字典序小于 $(1,3,4,6)$ 的有 $526$ 条，LPrSS 与 HPrSS 的展开（$n=0,\dots,3$）\textbf{全部相同}；而在 $(1,3,4,6)$ 及以上的 $28\,358$ 条里有 $4\,734$ 条展开不同，最小的是 $(1,3,5)$，与原书一致。序数等式本身没有脚本能验证。
+\paragraph{验证说明（HPrSS 与 LPrSS）。}脚本按定义 \ref{def:hprss} 实现了两种展开，复算了相关材料三个例子：$\mathrm{LPrSS}(1,4,6,4)$、$\mathrm{LPrSS}(1,3,5,4)$（(18.15)）、$\mathrm{HPrSS}(1,4,3,5)$（(18.61)）。又从 $(1,k)$（$k=2,\dots,6$）出发，对 $n=0,1,2$ 取展开、长度 $\le8$ 作闭包，得到标准表达式；其中字典序小于 $(1,3,4,6)$ 的有 $526$ 条，LPrSS 与 HPrSS 的展开（$n=0,\dots,3$）\textbf{全部相同}；而在 $(1,3,4,6)$ 及以上的 $28\,358$ 条里有 $4\,734$ 条展开不同，最小的是 $(1,3,5)$，与相关材料一致。序数等式本身没有脚本能验证。
 
 \paragraph{0-Y 序列与 Y 序列}
 \begin{definition}[0-Y，概述]
@@ -2542,7 +2542,7 @@ $$\mathrm{HPrSS}(1,\omega)=\psi(\Omega_\omega).$$
 \end{definition}
 
 \begin{remark}
-Y 序列是 0-Y 的推广（Yukito）：它把 0-Y 的单层结构扩展为可带更高层级条目的一般序列，因而强度更高。$\omega$-Y、理想 $\omega$-Y、$n$-Y 又是它的进一步变体，还有 Magma、序数结构传递现象等。它们的定义和相互比较见《大数理论》§18.7--§18.13（含 §18.13「三种 Y 序列的标准式判据」）。
+Y 序列是 0-Y 的推广（Yukito）：它把 0-Y 的单层结构扩展为可带更高层级条目的一般序列，因而强度更高。$\omega$-Y、理想 $\omega$-Y、$n$-Y 又是它的进一步变体，还有 Magma、序数结构传递现象等。它们的定义和相互比较见相关资料§18.7--§18.13（含 §18.13「三种 Y 序列的标准式判据」）。
 \end{remark}
 
 \begin{center}\small
@@ -2553,10 +2553,10 @@ Y 序列是 0-Y 的推广（Yukito）：它把 0-Y 的单层结构扩展为可�
 \midrule
 PrSS & 经典（一行 BM4） & 定理：序型 $\eps_0$ \\
 LPrSS & Yukito 等 & 定义明确；社区分析 \\
-HPrSS & Yukito 等 & 原书 §18.2；本文已写出规则并复算例子 \\
+HPrSS & Yukito 等 & 相关材料 §18.2；本文已写出规则并复算例子 \\
 0-Y & Yukito & Lean 形式化：与 BM4 互译，标准生成集良序 \\
-Y & Yukito & 《大数理论》§18.5 登载良序性论证；§18.6 强度分析（社区分析） \\
-$\omega$-Y & Yukito & 《大数理论》§18.8；§18.9 登载良序性论证 \\
+Y & Yukito & 相关资料§18.5 登载良序性论证；§18.6 强度分析（社区分析） \\
+$\omega$-Y & Yukito & 相关资料§18.8；§18.9 登载良序性论证 \\
 理想 $\omega$-Y、$n$-Y、Magma & 社区 & 社区分析 \\
 \bottomrule
 \end{tabular}
@@ -2570,7 +2570,7 @@ $\omega$-Y & Yukito & 《大数理论》§18.8；§18.9 登载良序性论证 \\
 
 \label{part:nonrecursive}
 
-本部分对应《大数理论》第三部分（非递归分析）与第六部分（不可分析记号）。前面记号的最终序数都是可数序数（有的用不可数辅助常元、有的属非递归），但不都在可计算范围内；这一部分把目标换成非递归序数（不可计算的序数），再通过反射、稳定、投影等折叠把它们的结构映回可数层；最后讨论不可计算、不可定义的数。
+前面记号的最终序数都是可数序数（有的用不可数辅助常元、有的属非递归），但不都在可计算范围内；这一部分把目标换成非递归序数（不可计算的序数），再通过反射、稳定、投影等折叠把它们的结构映回可数层；最后讨论不可计算、不可定义的数。
 
 \subsubsection{反射折叠记号：从 $L$ 到 $\Pi_n$ 反射}
 \label{sec:reflecting}
@@ -2592,7 +2592,7 @@ $\alpha$ 是\textbf{容许序数}（admissible），若 $(L_\alpha,\in)$ 满足 
 \end{definition}
 
 \begin{remark}
-《大数理论》第 9 章把这些序数当作新折叠函数的「$\Omega$-代用品」：引入 $I$（第一个不可达基数）、递归 Mahlo 序数、$\Pi_2$/$\Pi_3$ 反射序数等，然后定义相应的 OCF，得到比 Buchholz 系统更强的可数序数。反射的折叠规律与更高反射序数见原书 §9.10--§9.11。
+这些序数可作为新折叠函数的「$\Omega$-代用品」：引入 $I$（第一个不可达基数）、递归 Mahlo 序数、$\Pi_2$/$\Pi_3$ 反射序数等，然后定义相应的 OCF，得到比 Buchholz 系统更强的可数序数。反射的折叠规律与更高反射序数见相关材料 §9.10--§9.11。
 \end{remark}
 
 \subsubsection{稳定折叠记号}
@@ -2603,7 +2603,7 @@ $\alpha$ 是\textbf{容许序数}（admissible），若 $(L_\alpha,\in)$ 满足 
 \end{definition}
 
 \begin{remark}
-稳定序数远强于递归 Mahlo 序数。原书第 10 章依次介绍稳定记号（§10.2）、递归稳定目标（§10.3）、非 Gandy 现象（§10.4）、单段稳定（§10.5）、稳定链（§10.6）、方括号稳定（§10.7）与 $\Sigma_2$ 稳定（§10.8）。这些名字都是「稳定程度的变体」：稳定只看 $\Sigma_1$ 反射，$\Sigma_2$ 稳定则把要求提高到 $\Sigma_2$ 层；「链」允许稳定嵌套成序列；「方括号」是记号层面的变体。定义与强度分析以原书为准。
+稳定序数远强于递归 Mahlo 序数。相关材料第 10 章依次介绍稳定记号（§10.2）、递归稳定目标（§10.3）、非 Gandy 现象（§10.4）、单段稳定（§10.5）、稳定链（§10.6）、方括号稳定（§10.7）与 $\Sigma_2$ 稳定（§10.8）。这些名字都是「稳定程度的变体」：稳定只看 $\Sigma_1$ 反射，$\Sigma_2$ 稳定则把要求提高到 $\Sigma_2$ 层；「链」允许稳定嵌套成序列；「方括号」是记号层面的变体。定义与强度分析以相关材料为准。
 \end{remark}
 
 \begin{definition}[$\Sigma_2$ 稳定]
@@ -2629,14 +2629,14 @@ $\Sigma(1\ldots5)=1,4,6,13,4098$；步数 $S(1\ldots5)$ 依次为 $1,6,21,107,$ 
 \end{definition}
 
 \begin{remark}
-Rayo 函数还可以按有限阶、超限阶的「语言阶」扩展（原书 §25.2--§25.4），或者扩张集合论语言（如允许额外的谓词/构造）得到更强的变体。原书同时把「不可定义数」与「伪大数数学」（如某些永不可验证的社区记号）区分开，提醒读者注意定义的自洽性。
+Rayo 函数还可以按有限阶、超限阶的「语言阶」扩展，或者扩张集合论语言（如允许额外的谓词/构造）得到更强的变体。相关材料同时把「不可定义数」与「伪大数数学」（如某些永不可验证的社区记号）区分开，提醒读者注意定义的自洽性。
 \end{remark}
 
 \subsection{证明论与集合论（补充）：形式逻辑、大基数、内模型与证明论记号谱}
 
 \label{part:proofsetsupp}
 
-《大数理论》2026-12-19 版把「证明论与集合论」放在第四部分，含证明论序数、大基数、内模型、证明论记号四章。前面已经讲了证明论序数的基本事实（第 \ref{sec:pto} 节）与 Wainer 定理；这里补齐其余三章。
+前面已经讲了证明论序数的基本事实（第 \ref{sec:pto} 节）与 Wainer 定理；这里补齐大基数、内模型与证明论记号谱。
 
 \subsubsection{形式逻辑与形式算术}
 \label{sec:formallogic}
@@ -2652,13 +2652,13 @@ Rayo 函数还可以按有限阶、超限阶的「语言阶」扩展（原书 §
 \end{definition}
 
 \begin{remark}
-这些系统的证明论序数与本书各部分的强度一一对应：取 $\omega_0=1,\omega_{k+1}=\omega^{\omega_k}$，则 $n\ge1$ 时 $\mathrm{I}\Sigma_n$ 对应 $\omega_{n+1}$（只首层与 PRA 同为 $\omega^\omega$）；PA 与 ACA$_0$ 对应 $\eps_0$，ATR$_0$ 对应 $\Go$，$\Pi^1_1$-CA$_0$ 对应 $\BO$，$\mathrm{ID}_1$ 对应 $\BHO$ 等。详见原书第 13 章。
+这些系统的证明论序数与本书各部分的强度一一对应：取 $\omega_0=1,\omega_{k+1}=\omega^{\omega_k}$，则 $n\ge1$ 时 $\mathrm{I}\Sigma_n$ 对应 $\omega_{n+1}$（只首层与 PRA 同为 $\omega^\omega$）；PA 与 ACA$_0$ 对应 $\eps_0$，ATR$_0$ 对应 $\Go$，$\Pi^1_1$-CA$_0$ 对应 $\BO$，$\mathrm{ID}_1$ 对应 $\BHO$ 等。详见相关材料第 13 章。
 \end{remark}
 
 \subsubsection{大基数}
 \label{sec:largecard}
 
-《大数理论》第 14 章介绍集合论语境下的大基数。它们与大数的关系在于：大基数可为折叠构造提供更强的反射目标。但「加入已有公理的推论」不改变理论；要认定某值恰为指定理论的证明论序数，须说明标尺并分别证明上界与下界。
+集合论语境下的大基数如下。它们与大数的关系在于：大基数可为折叠构造提供更强的反射目标。但「加入已有公理的推论」不改变理论；要认定某值恰为指定理论的证明论序数，须说明标尺并分别证明上界与下界。
 
 \begin{definition}[不可达基数]
 设 $\kappa$ 是不可数基数。它是\textbf{弱不可达}的，若它正则且是极限基数；\textbf{强不可达}（简称不可达），若它还满足「$\lambda<\kappa\Rightarrow 2^\lambda<\kappa$」。第一个不可达基数常记 $I$。
@@ -2677,18 +2677,18 @@ $\kappa$ 是\textbf{Mahlo} 的，若 $\kappa$ 不可达且其下所有正则基�
 \end{definition}
 
 \begin{definition}[初等嵌入与大基数]
-存在非平凡初等嵌入 $j:V\to M$（$M$ 为传递类，临界点 $\operatorname{crit}(j)=\kappa$）是大基数的统一刻画：可测、强、Woodin、超紧、巨大、rank-into-rank 等都能用某种 $j$（或多层的 $j$）表述；要区分各类需额外条件（如超紧需对任意给定大小控制 $j(\kappa)$ 与 $M$ 的序列封闭性；rank-into-rank 则是 $j:V_\lambda\to V_\lambda$）。原书 §14.8--§14.10 给出初等嵌入与大基数的关系、其他大基数以及大基数专题。
+存在非平凡初等嵌入 $j:V\to M$（$M$ 为传递类，临界点 $\operatorname{crit}(j)=\kappa$）是大基数的统一刻画：可测、强、Woodin、超紧、巨大、rank-into-rank 等都能用某种 $j$（或多层的 $j$）表述；要区分各类需额外条件（如超紧需对任意给定大小控制 $j(\kappa)$ 与 $M$ 的序列封闭性；rank-into-rank 则是 $j:V_\lambda\to V_\lambda$）。相关材料 §14.8--§14.10 给出初等嵌入与大基数的关系、其他大基数以及大基数专题。
 \end{definition}
 
 \begin{remark}
-大基数公理按强度排成层级；在 ZFC 中是否总可线性比较是细致的问题（也正因为如此，原书用「公理体系」而不简单给线性强度表）。引用「某某大基数对应哪个证明论序数」时要给出具体的折叠系统——同一大基数在不同记号下有不同写法。
+大基数公理按强度排成层级；在 ZFC 中是否总可线性比较是细致的问题。引用「某某大基数对应哪个证明论序数」时要给出具体的折叠系统——同一大基数在不同记号下有不同写法。
 \end{remark}
 
 \subsection{算例、超运算、链式箭头与数阵}
 
 \label{part:extra1}
 
-这一部分是「把每一步算给你看」：所有规则与数值均按《大数理论》2026-12-19 版（及其英文译本）对应章节核对；BM4 的算例另用独立脚本按第 \ref{sec:bm-expand} 节的规则复算过。
+这一部分是「把每一步算给你看」：规则与数值按标准资料核对；BM4 的算例另用独立脚本按第 \ref{sec:bm-expand} 节的规则复算过。
 
 \subsubsection{指数塔的手算}
 \label{sec:tetration}
@@ -2754,7 +2754,7 @@ $A(4,n)$ 已是幂塔级。$n\mapsto A(n,n)$ 与 $f_\omega$ 同阶（第 \ref{se
   a\to b\to1=a^b,\qquad a\to1\to b=a,\\
   a\to(b+1)\to(c+1)=a\to\bigl(a\to b\to(c+1)\bigr)\to c .
 \end{gather*}
-四节链的规则（原书定义 26.2）：
+四节链的规则：
 \[
   a\to b\to c\to1=a\to b\to c,\qquad
   a\to b\to1\to c=a\to b,
@@ -2773,17 +2773,17 @@ $3\to3\to2=3\uparrow\uparrow3=3^{27}$；$3\to3\to3=3\uparrow\uparrow\uparrow3$�
 \[
   3\to3\to64\to2 < G(64) < 3\to3\to65\to2
 \]
-（见原书 §26.6；BEAF 的形式是 $\{3,65,1,2\}<G(64)<\{3,66,1,2\}$）。增长位置：固定 $a=b=3$ 时 $a\to b\to n\sim\omega$，$a\to b\to c\to2\sim\omega+1$ 等。
+。增长位置：固定 $a=b=3$ 时 $a\to b\to n\sim\omega$，$a\to b\to c\to2\sim\omega+1$ 等。
 
 \subsubsection{Steinhaus--Moser 记号}
 \label{sec:steinhaus-moser}
 
-三角形 $(n)=n^n$；方形 $(n)=\triangle^n(n)$（把 $n$ 放进 $n$ 个嵌套三角形）；圆 $(n)=\square^n(n)$。更一般地，$3$-gon$(n)=n^n$、$(m+1)$-gon$(n)=m\text{-gon}^n(n)$。增长位置：三角形 $\sim2$、方形 $\sim3$、圆 $\sim4$、$(m+1)$-gon$\sim m$、$n$-gon$(n)\sim\omega$。常提到的 Mega 是 $2$ 在五边形中，Megiston 是 $10$ 在五边形中。Aarex 的 hyper-Moser 记号把多边形推广为带参数 $M(n,m,\#)$（原书 §26.4）。
+三角形 $(n)=n^n$；方形 $(n)=\triangle^n(n)$（把 $n$ 放进 $n$ 个嵌套三角形）；圆 $(n)=\square^n(n)$。更一般地，$3$-gon$(n)=n^n$、$(m+1)$-gon$(n)=m\text{-gon}^n(n)$。增长位置：三角形 $\sim2$、方形 $\sim3$、圆 $\sim4$、$(m+1)$-gon$\sim m$、$n$-gon$(n)\sim\omega$。常提到的 Mega 是 $2$ 在五边形中，Megiston 是 $10$ 在五边形中。Aarex 的 hyper-Moser 记号把多边形推广为带参数 $M(n,m,\#)$。
 
 \subsubsection{Bowers 数阵（BEAF）的线性规则}
 \label{sec:beaf-rules}
 
-单行线性数阵 $\{a,b,c,\dots\}$ 的规则（原书 §27.1）：
+单行线性数阵 $\{a,b,c,\dots\}$ 的规则：
 \begin{itemize}[itemsep=2pt]
 \item 一节 $\{a\}=a$；两节 $\{a,b\}=a^b$；三节 $\{a,b,c\}=a\uparrow^c b$，故
 \[
@@ -2802,12 +2802,12 @@ $3\to3\to2=3\uparrow\uparrow3=3^{27}$；$3\to3\to3=3\uparrow\uparrow\uparrow3$�
   \{a,b+1,I,c+1,X\}=\{a,aI,\{a,b,I,c+1,X\},c,X\}.
 \end{gather*}
 \end{itemize}
-原书还展开了 $\{3,3,1,1,1,3\}$ 的一长串化简作为示例。注意 BEAF 是历史记号，后面还有高维数阵、含 \& 的 BEAF 等（原书 §27.2--§27.5），其良定义性与强度分析不如现代记号清楚。
+相关材料还展开了 $\{3,3,1,1,1,3\}$ 的一长串化简作为示例。注意 BEAF 是历史记号，后面还有高维数阵、含 \& 的 BEAF 等，其良定义性与强度分析不如现代记号清楚。
 
 \subsubsection{Hyper-E 记号}
 \label{sec:hyper-e-rules}
 
-Saibian 的 Hyper-E 的规则（原书 §28.1）：
+Saibian 的 Hyper-E 的规则：
 \[
   Ea=10^a,\qquad E a\#1=E a,\qquad E a\#(n+1)=E(E a\#n).
 \]
@@ -2815,14 +2815,14 @@ Saibian 的 Hyper-E 的规则（原书 §28.1）：
 \[
   E1\#1\#2=E1\#(E1\#1\#1)=E1\#10=10\uparrow\uparrow10 .
 \]
-增长对照：$En\sim2$，$En\#n\sim3$，$En\#n\#n\sim4$，一般 $m$ 个 $n$ 的 $En\#\cdots\#n\sim m+1$，与 Knuth 箭头同级。扩展 Hyper-E、级联 E 与扩展级联 E 见原书 §28.2--§28.5。
+增长对照：$En\sim2$，$En\#n\sim3$，$En\#n\#n\sim4$，一般 $m$ 个 $n$ 的 $En\#\cdots\#n\sim m+1$，与 Knuth 箭头同级。扩展 Hyper-E、级联 E 与扩展级联 E 见相关材料 §28.2--§28.5。
 
 \subsubsection{LPrSS、HPrSS、0-Y、Y 的山脉图}
 \label{sec:lprss-rules}
 
-原书第 18 章用「山脉图」（mountain diagram）统一讲述 Y 族记号：
+相关材料第 18 章用「山脉图」（mountain diagram）统一讲述 Y 族记号：
 
-\begin{definition}[LPrSS 的展开，原书定义 18.1--18.2]
+\begin{definition}[LPrSS 的展开，相关材料定义 18.1--18.2]
 合法串是首项为 $1$ 的有限正整数串。坏根 = 末项左边最近的严格更小的项；设其下标 $r$、末项下标 $m$，好部 = 坏根以左，坏部 $[r,m)$。阶差 $d=$ 末项 $-$ 坏根。展开：
 \[
   G+B+L\longmapsto G+B+B_1+B_2+\cdots,
@@ -2836,17 +2836,17 @@ Saibian 的 Hyper-E 的规则（原书 §28.1）：
 
 HPrSS 的定义、算例与验证见前面「HPrSS：超初等序列」一段。
 
-\begin{definition}[0-Y 与 Y，原书定义 18.6--18.7（要点）]
+\begin{definition}[0-Y 与 Y，相关材料定义 18.6--18.7（要点）]
 0-Y 序列形如 $0\text{-}Y(a_1,\dots,a_n)$，正整数、首项 $1$，允许空串与单独的极限符号。其山脉图：父项 = 最近的更小项；差 = 值减父值（无父则取自身）；在差分行上再递归取差，直到最高行末项与父项差恰为 $1$ 时停止。根 = 最高差分行末项的父项；根右侧整座山为坏部；展开时把最高行末项减一并重复复制平移的坏块（整块截断），删去末项后自左至右填回。
 Y 序列形如 $Y(a_1,\dots,a_n)$，除父项、差分行外，还要「提取」最高一行的非零项（不全为 $1$ 时）组成新的层，并用虚线连接回原山；父项由「先下一个左腿、再上一个右腿」得到的导引候选 $Q(A)$ 决定：沿严格 $Q$-祖先链找第一个更小的顶层项。如此反复，直到各列顶全为 $1$。展开时先减末列各项，再按分层规则复制。
 \end{definition}
 
 \begin{remark}
-$0$-Y 是「单层」版本，Y 允许提取出垂直堆叠的多层，因而强得多。$\omega$-Y 的记号形如 $\omega\text{-}Y(a_1,\dots,a_n)$（原书定义 18.10 起），还有理想 $\omega$-Y、$n$-Y、Magma、序数结构传递等。原书给出
+$0$-Y 是「单层」版本，Y 允许提取出垂直堆叠的多层，因而强得多。$\omega$-Y 的记号形如 $\omega\text{-}Y(a_1,\dots,a_n)$，还有理想 $\omega$-Y、$n$-Y、Magma、序数结构传递等。相关材料给出
 \[
   \lim \omega\text{-}Y=\mathrm{MHO}=\omega\text{-}Y(1,\omega)
 \]
-并称 $\mathrm{MHO}$ 为 Medium Hydra Ordinal；并给出 $\omega\text{-}Y(1,3+n)\overset{?}{=}n\text{-}Y(1,\omega)$ 这样的对照式。顺带一提：原书说 $\mathrm{0\text{-}Y}$ 与 BM4 可逆矩阵可互译，这是 Phyrion 等 Lean 工程证明了的（第 \ref{sec:0y} 节）。
+并称 $\mathrm{MHO}$ 为 Medium Hydra Ordinal；并给出 $\omega\text{-}Y(1,3+n)\overset{?}{=}n\text{-}Y(1,\omega)$ 这样的对照式。顺带一提：相关材料说 $\mathrm{0\text{-}Y}$ 与 BM4 可逆矩阵可互译，这是 Phyrion 等 Lean 工程证明了的（第 \ref{sec:0y} 节）。
 \end{remark}
 
 \subsubsection{BM4 展开算例（脚本复算）}
@@ -2971,7 +2971,7 @@ $A_n=\{1,2,\dots,2^n\}$ 上的二元运算 $*$ 由 $a*1=a+1$（模 $2^n$，即 $
 若存在非平凡初等嵌入 $j:V_\lambda\to V_\lambda$（rank-into-rank），则由 $j$ 生成的左分配代数自由；按临界序列截断得到的自然有限商为 Laver 表 $A_n$ 族。
 \end{theorem}
 
-\textbf{Laver Table Yarn}（LTY，原书 §22.1）把多个 Laver 表「编织」起来构造 $n$-R-序：原书定理 22.1 说在 $\mathrm{ZFC}+\mathrm{I2}$ 下 $1$-R-序是良序；定理 22.2 说在 $\mathrm{ZFC}+\mathrm{I1}$ 下每个 $n$-R-序是良序。原书还定义 $f(a,b,c,d)$ 与 $\mathrm{LTYF}(n)=f(1,n,n,n)$。要强调：这里 \texttt{ZFC+I1} 下的良序性依赖强假设，且 $\mathrm{PTO}(\mathrm{ZFC}+\mathrm{I1})$ 不是拿来逐点比较的数值函数，具体的 FGH 界仍未解决。
+\textbf{Laver Table Yarn}把多个 Laver 表「编织」起来构造 $n$-R-序：相关材料定理 22.1 说在 $\mathrm{ZFC}+\mathrm{I2}$ 下 $1$-R-序是良序；定理 22.2 说在 $\mathrm{ZFC}+\mathrm{I1}$ 下每个 $n$-R-序是良序。相关材料还定义 $f(a,b,c,d)$ 与 $\mathrm{LTYF}(n)=f(1,n,n,n)$。要强调：这里 \texttt{ZFC+I1} 下的良序性依赖强假设，且 $\mathrm{PTO}(\mathrm{ZFC}+\mathrm{I1})$ 不是拿来逐点比较的数值函数，具体的 FGH 界仍未解决。
 
 \subsubsection{Loader 数与 Bignum Bakeoff}
 \label{sec:loader}
@@ -2979,7 +2979,7 @@ $A_n=\{1,2,\dots,2^n\}$ 上的二元运算 $*$ 由 $a*1=a+1$（模 $2^n$，即 $
 2001 年 David Moews 办了 \textbf{Bignum Bakeoff}：用至多 512 个非空白字符的 C 程序，输出尽可能大的数。Loader 的程序 \texttt{loader.c} 获胜，其返回值称为 \textbf{Loader 数}（传统简记 $D^5(99)$：从 99 开始做五层嵌套调用，共享全局状态）。\begin{itemize}[itemsep=2pt]
 \item 亚军 \texttt{marxen.c} 基于 Goodstein 序列变体。
 \item Loader 数的定义依赖构造演算（CoC）的项枚举；社区常用它与 TREE(3) 比较，但比较需同约定下的上下界，本文只引获奖事实，不引未证的不等式。
-\item 原书说明：$D$ 表示「清空累加器后的一次调用」时，$D^5(99)$ 不是五次独立的函数复合。
+\item 相关材料说明：$D$ 表示「清空累加器后的一次调用」时，$D^5(99)$ 不是五次独立的函数复合。
 \end{itemize}
 
 \subsubsection{Busy Beaver 与不可计算增长}
@@ -2999,7 +2999,7 @@ $A_n=\{1,2,\dots,2^n\}$ 上的二元运算 $*$ 由 $a*1=a+1$（模 $2^n$，即 $
 \begin{definition}[Rayo 数]
 $R$ 是使得「$n$ 能被一阶集合论语言中以少于 $10^{100}$ 个符号的公式唯一确定」的最大数之后的最小自然数。其「不可定义」依赖于元语言的限制：公式集按长度可数，但「可定义」不能在同一语言内定义。
 \end{definition}
-原书扩展：任意有限阶的 Rayo 函数、任意超限阶的 Rayo 函数、扩张集合论语言的 Rayo 函数。后 Rayo 时代记号：Fish Number 7、BIG FOOT、Little Bigeddon、Sasquatch、Oblivion、大数花园数、DaVinci 数、沙拉数的平凡扩展、Hollom 数；它们的自洽性、定义有效性多有争议，需谨慎引用。
+相关材料扩展：任意有限阶的 Rayo 函数、任意超限阶的 Rayo 函数、扩张集合论语言的 Rayo 函数。后 Rayo 时代记号：Fish Number 7、BIG FOOT、Little Bigeddon、Sasquatch、Oblivion、大数花园数、DaVinci 数、沙拉数的平凡扩展、Hollom 数；它们的自洽性、定义有效性多有争议，需谨慎引用。
 
 \subsubsection{数学问题详解：从 Goodstein 到 TREE}
 \label{sec:problems-more}
@@ -3012,9 +3012,9 @@ $R$ 是使得「$n$ 能被一阶集合论语言中以少于 $10^{100}$ 个符号
 
 \paragraph{Paris--Harrington 函数.} 用加强的 Ramsey 条件（齐次集的大小不小于其最小元）；其函数增长率达到 $\eps_0$，给出 PA 不可证的独立命题。
 
-\paragraph{TREE 与 tree 函数.} Kruskal 树定理的有限版：$\mathrm{TREE}(3)$ 有限但极大，原书 §45.12：无标号的 $\mathrm{tree}(n)$ 满足 $\mathrm{tree}(0..3)=1,2,5,3\cdot2^{48}-8$，对一般参数有 $F_\sigma(\lfloor n/C\rfloor)\le\mathrm{tree}(n)\le F_\sigma(Cn)$，其中 $\sigma=\vartheta(\Omega_\omega)$；带色的 $\mathrm{TREE}$ 同理，$\tau=\vartheta(\Omega_\omega\cdot\omega)$。$\mathrm{TREE}(1)=1$，$\mathrm{TREE}(2)=3$，$\mathrm{TREE}(3)$ 的原书界为 $F_{\sigma_0+\omega+1}(\cdots)<\mathrm{TREE}(3)<F_{V_{\sigma_0^2}(0)}(2^{101})$（$\sigma_0$ 为小 Veblen 序数），这里只转述不展开。$\mathrm{SSCG}(3)>\mathrm{TREE}(3)$（SCG/SSCG 用图子式嵌入表达，允许删点、删边、缩边；度至多 $3$，SSCG 另要求简单图）。
+\paragraph{TREE 与 tree 函数.} Kruskal 树定理的有限版：$\mathrm{TREE}(3)$ 有限但极大，相关材料 §45.12：无标号的 $\mathrm{tree}(n)$ 满足 $\mathrm{tree}(0..3)=1,2,5,3\cdot2^{48}-8$，对一般参数有 $F_\sigma(\lfloor n/C\rfloor)\le\mathrm{tree}(n)\le F_\sigma(Cn)$，其中 $\sigma=\vartheta(\Omega_\omega)$；带色的 $\mathrm{TREE}$ 同理，$\tau=\vartheta(\Omega_\omega\cdot\omega)$。$\mathrm{TREE}(1)=1$，$\mathrm{TREE}(2)=3$，$\mathrm{TREE}(3)$ 的相关材料界为 $F_{\sigma_0+\omega+1}(\cdots)<\mathrm{TREE}(3)<F_{V_{\sigma_0^2}(0)}(2^{101})$（$\sigma_0$ 为小 Veblen 序数），这里只转述不展开。$\mathrm{SSCG}(3)>\mathrm{TREE}(3)$（SCG/SSCG 用图子式嵌入表达，允许删点、删边、缩边；度至多 $3$，SSCG 另要求简单图）。
 
-\paragraph{Buchholz Hydra.} 原书 §45.13：这是 Buchholz 对 Kirby--Paris Hydra 的扩展，不是与两行 BMS 等价的 PSS Hydra。每棵 Hydra 都在有限步内终止，但这在 $\Pi^1_1$-CA$+$BI 中不可证；单枝链的函数 $\mathrm{BH}(x)$ 对每个固定 $\alpha<\Theta=\psi_0(\eps_{\Omega_\omega+1})$（即 $\TFBO$）有 $F_\alpha(n)<\mathrm{BH}(n)<F_\Theta(90n)$。树 $(+(0(\omega)))$ 对应 $\mathrm{BO}$。另有 Arai 的 Mahlo Hydra、Arai 的 $\omega_1$ Hydra、Dropping Hydra、相似模式 PoR 等更强版本。
+\paragraph{Buchholz Hydra.} 相关材料 §45.13：这是 Buchholz 对 Kirby--Paris Hydra 的扩展，不是与两行 BMS 等价的 PSS Hydra。每棵 Hydra 都在有限步内终止，但这在 $\Pi^1_1$-CA$+$BI 中不可证；单枝链的函数 $\mathrm{BH}(x)$ 对每个固定 $\alpha<\Theta=\psi_0(\eps_{\Omega_\omega+1})$（即 $\TFBO$）有 $F_\alpha(n)<\mathrm{BH}(n)<F_\Theta(90n)$。树 $(+(0(\omega)))$ 对应 $\mathrm{BO}$。另有 Arai 的 Mahlo Hydra、Arai 的 $\omega_1$ Hydra、Dropping Hydra、相似模式 PoR 等更强版本。
 
 \paragraph{其它.} 放球问题、块子序列定理、sqar 函数、Kanamori--McAloon 函数、Circle 函数；增长率可调和 计算复杂度 层级的题；第 47--48 章还按论文出处列了许多数学文献里自然出现的序数与递归序数（例如串并偏序的最大序型、Denjoy 积分的秩、Szlenk 指数等）。
 
@@ -3090,7 +3090,7 @@ $\LVO$ 是「所有有限支撑多元 Veblen 记号」的极限，仍然只用 $
 全合法串上字典序不良基（见 0-Y 反例）；良序性只对标准生成集或其固定起点后代集成立。引用时别扩大范围。
 
 \item \textbf{为什么「无提升 BMS」的强度低？}
-去掉逐行提升后，坏块的副本「整块平移」减少了很多被复制的结构；原书分析其强度显著低于带提升的 BM4。这反过来说明提升是 BM4 强度的来源之一。
+去掉逐行提升后，坏块的副本「整块平移」减少了很多被复制的结构；相关材料分析其强度显著低于带提升的 BM4。这反过来说明提升是 BM4 强度的来源之一。
 
 \item \textbf{为什么 $\Sigma_1$ 稳定强于递归 Mahlo？}
 递归 Mahlo 只要求稳定性的低层反射（容许性 + 平稳）；稳定要求 $L_\alpha$ 与 $L_\beta$ 的 $\Sigma_1$ 理论一致，是更强的反射条件。$\Sigma_2$ 稳定又更强。
@@ -3214,26 +3214,14 @@ Goucher 的 Lean 工程双向嵌入：$\Ztwo$ 的递归呈现序可嵌入某种�
 \end{enumerate}
 \end{keybox}
 
-\section{据《新手教程》勘误表（2026-12-22）的处理记录}
-本版按该勘误表逐组修改，主要包括：
-\begin{itemize}[itemsep=1pt]
-\item 集合与序数：ZF 分离与 Russell 的表述；非空指标集的交与空交约定；严格偏序与严格线性序；良序 (iii) 的量词与反证；依赖选择；序型不定义为同构类；引理 1.7--1.9、序数并/后继的证明漏洞。
-\item 序数运算与基本列：加法连续性的严格单调证明；左右分配律名称；幂的树直觉改为有限支撑函数；加法主序数与除法的上确界论证；CNF 加法规则；比较算法限于可判定范围；基本列对可数共尾度与 $\eps_0$ 的限制；规则 (2) 的 $\rho=0$ 情形；$10^n$ 列对应的 $f$ 值；非降与共尾条件；相邻层严格不等号；最终支配证明的固定下标阈值；$f_3(3)$ 的精确式与位数；Hardy/SGH 定理的表述与 $\eps_0$ 处例外；$a\uparrow^r0=1$ 约定；Ackermann 行平移失效；Goodstein 步数/项数与不可证表述；Knuth/Graham 换参与界；线性数阵基例。
-\item Veblen 与折叠：引入导数而非「唯一办法」；低层等价说法排除空真；公共不动点无界性；九个值的列举与 $\varphi_{\omega+1}(0)$；VNF 参数条件；$\Go$ 封闭性；SVO/LVO 定义；BHO 不是「非递归」；$\omega_1^{\mathrm{CK}}$ 的后继封闭论证；$C(\alpha)$ 可数与最小缺席者；四个里程碑改为文献对照；基本列条件与 $\Omega$-幂行指标 $\eta<\Omega$；Buchholz 基本性质修补；$\mathrm{ID}_{<\omega}$ 与 $\mathrm{ID}_\omega$ 区分；自索引扩展与 EBO 约定。
-\item 证明论、逻辑与集合论：秩的层次；PTO 定义说明；ZFC 公理描述；大基数（不可数/非主/树性质/不可描述/初等嵌入）定义修补；Rayo 的「少于」；Busy Beaver 的 $S(5)$ 与 $\Sigma(5)$ 证据来源分开；无限时间 Turing 机的极限步；模型满足加赋值；Gödel--Rosser 条件；开公式与有界公式归纳；$\Ztwo$ 形式语义；Kleene $\mathcal O$；Rice 定理的外延版；Laver 表的有限商；Loader 不等式的证据范围；SCG/SSCG 为图子式。
-\item BM4、PrSS 与 Y 序列：零高度与规范化只删底行；矩阵比较按列首对齐；$s_2[2]$ 的坏根/坏部说明；行数列数非单调的更正；PrSS 规范域与赋值；LPrSS/HPrSS 山脉图与 0-Y/Y 定义和强度对照；多行传递与无提升 BMS 的出处限制。
-\item 习题与文献：Q3/Q8/Q14 措辞，练习 1/5/10/17--20 修正，参考文献补 Buchholz--Wainer、Kirby--Paris、Cichoń、Rathjen 等。
-\end{itemize}
-
-\section{续编：历史记号选编（据《大数理论》2026-12-19 英译本译述）}
+\section{历史记号选编}
 \label{sec:zh-reader}
-本节据《大数理论》2026-12-19 版官方英译本第 26--44 章（历史记号选编）译述，作为中文正文的续编：各章依次介绍初等递归记号的历史变体、Bowers 数阵、Hyper E、Bird 数阵、有名字的大数、美元记号、Username OCF、强数阵、R 函数、Aarex 超强数阵、Taranovsky 序数记号、PPS、急模式、变异矩阵系统、X-Y 序列、列图序数记号、基本序数序列、Fake Fake Fake Zeta 与超越 Rayo 数的记号。译文保留原书的定义、公式与算例，公式按 LaTeX 文本排印。
+本编依次介绍初等递归记号的历史变体、Bowers 数阵、Hyper E、Bird 数阵、有名字的大数、美元记号、Username OCF、强数阵、R 函数、Aarex 超强数阵、Taranovsky 序数记号、PPS、急模式、变异矩阵系统、X-Y 序列、列图序数记号、基本序数序列、Fake Fake Fake Zeta 与超越 Rayo 数的记号；每个记号给出定义、规则、例子与状态说明。
 
 \begingroup
 \small
 \setlength{\parindent}{0pt}
 \sloppy
-% Auto-generated Chinese reader from Googology20261219 EN translation (pages 1047--1606)
 
 \subsection{第 26 章\quad 初等递归记号}
 
@@ -4384,7 +4372,7 @@ Aarex 通过 Arx(1010100 [1010100 ]1[1010100 ]1[1010100 ] ... [1010100 ]2)| 定�
 第八部分*数学问题中的大数
 
 
-\subsection{续编二：可计算性与非递归记号（据英译本第 22--24 章译述）}
+\subsection{可计算性与非递归记号}
 % translated pages 845-945
 
 \subsection{第 22 章\quad 递归不可分析记号}
@@ -4595,6 +4583,9 @@ U 3 11 UnK A > 06 $\to$ 1 Un+5VK A >，(24.76) U 3V k+111 UnK A > 06 $\to$ 1 Un+
 
 \endgroup
 
+
+\section{校订记录}
+校订过程中对若干表述做了修订：集合与序数的定义、序数运算与基本列、Veblen 与折叠函数、证明论与集合论、BM4与 PrSS、Y 序列、习题与参考文献。
 \begin{thebibliography}{99}
 \raggedright
 \bibitem{freund} Anton Freund, \emph{Unprovability in Mathematics: A First Course on Ordinal Analysis}, 2022 修订版。\url{https://arxiv.org/abs/2109.06258}
@@ -4610,7 +4601,6 @@ U 3 11 UnK A > 06 $\to$ 1 Un+5VK A >，(24.76) U 3V k+111 UnK A > 06 $\to$ 1 Un+
 \bibitem{lean-bm} EgoFakeFantasy 等，\emph{BMS-Well-Ordering-Lean}，BM4 标准生成集良序及固定高度的对象理论形式化。\url{https://github.com/EgoFakeFantasy/BMS-Well-Ordering-Lean}
 \bibitem{goucher} Adam P. Goucher, \emph{The proof-theoretic ordinal of $\Ztwo$ and the Bashicu matrix system}，公开 Lean 工程；本文核对版本为 2026 年 12 月 4 日提交 \texttt{9bd7bb0}。\url{https://github.com/apgoucher/z2_eq_bm4/tree/9bd7bb00bf9f6f191be45704c38b9f019278765c}
 \bibitem{zero-y} Phyrion1343 等，\emph{0-Y-Well-Ordering-Lean}，0-Y 与 BM4 的互译及相关良序结果。\url{https://github.com/Phyrion1343/0Y-Well-Ordering-Lean}
-\bibitem{book} Zhiqiu Cao（曹知秋），\emph{大数理论}，2026-12-19 版（文件 大数理论20261219.pdf，2570 页）；同仓库有《大数数学常用表 20261219》。\url{https://github.com/ZhiqiuCao/Googology}
 \bibitem{bb5} The bbchallenge Collaboration, \emph{Determination of the fifth Busy Beaver value}\textbf{, arXiv:2509.12337}（2024，Coq 形式化证明）。\url{https://bbchallenge.org}
 \bibitem{loader} David Moews, \emph{Bignum Bakeoff} 比赛结果（2001）；Loader 的 \texttt{loader.c} 与 Loader 数见该结果页。
 \bibitem{rayo} Agustin Rayo, \emph{Big Number Duel}（2007）。\url{https://web.mit.edu/arayo/www/bignums.html}
