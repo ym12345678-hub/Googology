@@ -63,27 +63,60 @@
 \end{titlepage}
 \setcounter{page}{1}
 \begin{abstract}
-这份教程从集合、函数和序数算术讲起，用能手算的例子引入快速增长层级（FGH）、Veblen 函数、序数折叠和第四版 Bashicu 矩阵系统（BM4）。读完后，应能分别回答：这个式子按什么规则展开？为什么展开会停？把全部记号排好以后，其序型是多少？这三个问题不能用同一个例子回答。
+这是一本写给零基础读者的「大数数学」入门教程。全书从最基础的集合与函数讲起，一步步走到序数、快速增长层级（FGH）、Veblen 函数、序数折叠和第四版 Bashicu 矩阵系统（BM4）。
 
-下文注明主要结论的来源及证明范围：本文给出的证明、引自文献的定理、有限复算，或待核实。属社区讨论而未经形式化证明的结论，标为「社区分析」。
-
-正文区分经典定理、公开的 Lean 形式化结果和社区记号。特别是，Hunter 的预印本证明的是 BM4 标准生成集的良序性；2026 年公开的 Lean 项目给出了该序型与全二阶算术 $\Ztwo$ 的良序证明论序数相等的定理，两者的范围见第~\ref{sec:z2} 节。
+第一次读只需记住一句话：\textbf{先看定义和例题，证明可以先跳过；能做出一节里的例子，再往下走。}读完后，你应能回答三个问题：这个式子按什么规则展开？为什么展开会停？把这些记号排好以后，序型是多少？
 \end{abstract}
 \tableofcontents
 
-\section*{阅读建议}
+\section*{新人导读：怎么读这本书}
+\addcontentsline{toc}{section}{新人导读：怎么读这本书}
+欢迎！如果你从未接触过大数数学，不需要先把整本书从头到尾背完再理解。按下面的路线读，第一次不会卡住。
+
+\begin{keybox}{只要会这三样就能开始}
+1. 会数自然数、会做加法和乘法；\\
+2. 知道“集合”就是把一些东西放在一起（第 1 编会补全）；\\
+3. 对“无穷”“极限”有直觉就够了（例如 $1,2,3,\dots$ 没有最大的）。\\
+不认识的符号随时翻到前面的符号表；书中的公式不需要提前学高等数学。
+\end{keybox}
+
+\subsection*{三种读法（按时间选一种）}
 \begin{enumerate}[itemsep=2pt]
-  \item 先亲手算 $1+\omega$、$(\omega^\omega)[2]$ 和 $f_3(2)$。
-  \item 读 Veblen 和折叠时，区分函数的参数、所生成的记号、以及记号所表示的序数。
-  \item 读 BM4 时，先画父项，再决定坏部复制时哪些格子改变。
-  \item 最后再看证明论序数。不要用它代替对展开规则、增长函数或良序性的证明。
-  \item 本文只展开能给出完整规则、例子或证明的内容。凡标「未核实」处不应当作定理引用；Hunter、Goucher 与各 Lean 项目的结论按文献陈述引用，未自行验证。
+\item \textbf{速览（2--3 小时）}：只读第 1 编的「读法与符号」「序数算术」「Cantor 标准形式」「基本列」「快速增长层级」「大数实例」。遇到证明全部跳过，只看定义和例子。目标：知道序数是什么、$f_3(2)=2048$ 怎么来、Graham 数大概多大。
+\item \textbf{标准（2--4 周）}：读完第 1 编，再读第 2 编（Veblen、折叠、BM4 的前半），跳过标有「	extbf{选读}」的章节。目标：能亲手展开几个矩阵，理解为什么序数能衡量记号强度。
+\item \textbf{深入（按需查阅）}：再读第 3 编和第四编的选读材料；这些是参考手册式的进阶内容，不需要第一次就懂。
 \end{enumerate}
+
+\begin{keybox}{各色框是什么意思}
+\textbf{蓝框}：核心观念、读前提示；\textbf{绿框}：定义；\textbf{红框}：容易犯的错；\textbf{黄框（慢速讲解）}：只求建立画面、可以写得不太严格的直觉。\\
+遇到红框先看错在哪里，再回头看定义，往往最快。
+\end{keybox}
+
+\subsection*{第一次读，哪些可以先跳过}
+\begin{itemize}[itemsep=2pt]
+\item \textbf{所有「证明」}：第一次只读结论和例题；第二次回来再读证明。\
+\item \textbf{第 3 编的后面部分}（Laver 表、Loader 数、Rayo 数、大基数、内模型等）：知道名字和用途即可，用到再查。\
+\item \textbf{「历史记号选编」等选读章节}（第四编）：这是供查阅的资料，不是通读的正文；新手直接跳过。\
+\item 遇到「未核实」「社区分析」的字样：当作补充说明，不必背。
+\end{itemize}
+
+\subsection*{看不懂时怎么做}
+\begin{enumerate}[itemsep=2pt]
+\item 先回到上一个定义：多半是某个符号没认全。\
+\item 把公式里的字母换成具体的小数字试一遍（比如把 $\alpha,\beta$ 换成 $0,1,\omega$）。\
+\item 翻到后面「难点问答」和「术语表」，多数新手问题在那里有答案。\
+\item 还是不懂就做个记号跳过去；后面的例子常常会把它讲清楚。
+\end{enumerate}
+
+\begin{keybox}{学习路线一览}
+集合与函数 $\to$ 序数与序数算术 $\to$ CNF $\to$ 基本列 $\to$ FGH 与大数实例 $\to$ Veblen 与不动点 $\to$ 序数折叠 $\to$ BM4/PrSS $\to$ 证明论与选读。\\
+每一步先把前一节的「例」做一遍，再继续。
+\end{keybox}
 
 \section{序数、基本列与快速增长层级}
 
 
-\subsection{读法与符号}
+\subsection{读法与符号（先读这一节）}
 
 这份教程分两层写。凡是标着「直觉」「慢速」的段落，只求先把画面建立起来，允许不精确；凡是 \textbf{定义}、\textbf{定理}、\textbf{证明}，就要求每个词都有出处，能逐步核对。跳过第一层会不知道为什么要这样定义；跳过第二层，则学到的只是印象，遇到新记号仍然不会算。
 
@@ -3213,6 +3246,43 @@ Goucher 的 Lean 工程双向嵌入：$\Ztwo$ 的递归呈现序可嵌入某种�
  \item 良序性意味着标准项的严格下降关系是良序，因而展开不会无限进行，见 Hunter 及后续形式化；等式还识别出这条良序的精确序型，见 Goucher 的 Lean 工程。别用前一条结论代替后一条。
 \end{enumerate}
 \end{keybox}
+
+\clearpage
+\begin{keybox}{选读说明（新手可跳过这一编）}
+从这一节开始是\textbf{参考资料式}的选读：它按主题收集历史上的大数记号（阶乘扩展、链式箭头、数阵、强数阵、R 函数、Taranovsky 记号等），以及可计算性与不可计算数的基础。\
+\textbf{第一次读不需要从这里开始。}读完前面的主干内容后，有兴趣再挑其中一节查；如果只想知道「大数记号有哪些」，读每节的标题和第一个例子就够了。
+\end{keybox}
+
+\begin{center}\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{9.3cm}@{}}
+\toprule
+\textbf{选读章节} & \textbf{一句话说什么} \\
+\midrule
+初等递归记号 & 阶乘、超运算、Ackermann、Steinhaus--Moser、Conway 链式箭头等老记号 \\
+Bowers 数阵 & 用“数阵”把箭头层数写成多维参数（BEAF） \\
+Hyper E 记号 & 用 $E$ 和 $\#$ 表示指数塔与迭代替换 \\
+Bird 数阵 & Bird 的嵌套括号/斜杠数组记号 \\
+有名字的大数 & googol、Graham 数、TREE(3)、Rayo 数等常见名字 \\
+美元记号 & 美元记号及其线性数阵推广 \\
+Username's OCF & 社区用折叠函数逐级用大基数造序数 \\
+强数阵 & 强数组记号（SAN）及其下降数阵变体 \\
+R 函数 & R 函数及其嵌套数组版本 \\
+Aarex 超强数阵 & Aarex 的 aPAN / aSAN 记号 \\
+Taranovsky 记号 & 用构造子 $C$ 写序数的记法系统 \\
+PPS / 急模式 / MMS & 三类现代变体记号（定义与强度分析） \\
+X-Y 序列 & Y 序列的推广 \\
+列图序数记号 & 用列与连线表示序数结构 \\
+基本序数序列（FOS） & 基本序列的记号系统 \\
+Fake Fake Fake Zeta & 社区记号 fffz 及其强化 \\
+超越 Rayo 数的记号 & BIG FOOT、Sasquatch 等大数记号与争议 \\
+递归不可分析记号 & Laver Table Yarn、Loader 数、WBM 等 \\
+可计算性理论 & 递归函数、Turing 机、停机问题、Turing 度 \\
+不可计算数 & Busy Beaver、BB$\lambda$、超越计算模型 \\
+不可定义数 & Rayo 数及各种不可定义大数 \\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \section{历史记号选编}
 \label{sec:zh-reader}
