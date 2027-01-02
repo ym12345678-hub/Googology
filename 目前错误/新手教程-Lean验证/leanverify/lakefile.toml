@@ -1,0 +1,6 @@
+name = "bookverify"
+version = "0.1.0"
+defaultTargets = ["Book"]
+
+[[lean_lib]]
+name = "Book"
